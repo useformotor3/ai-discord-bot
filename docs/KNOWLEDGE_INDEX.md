@@ -380,3 +380,5 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - Traceability: TR-23 MCU 보안/errata 증거, TR-24 Article 14 SRP 운영.
 - New test IDs: TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05 — 모두 NOT_RUN.
 - 제품 SKU와 MCU 주문 코드가 없으므로 기능·위험·errata 적용성은 UNVERIFIED.
+
+- ID integrity note: new dated SRC/CLM IDs and TST/TR IDs are unique; one historical ST-002 collision is documented, not silently renumbered.

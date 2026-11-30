@@ -1073,3 +1073,6 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 - 미확인: 제품 SKU, ST MCU 주문 코드, TI MSPM0 주문 코드, silicon revision, 실제 하드웨어/펌웨어 구성.
 - 시험: TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05는 NOT_RUN. 기존 시험도 이번 실행에서 수행하지 않았다.
 - 저장소 반영: cra-project-foundation에 문서 전용 변경을 반영했다. research_archive, 코드, production workflow, main은 수정하지 않았다.
+
+
+- ID audit (2026-11-30): new SRC/CLM/TST/TR IDs are unique. One legacy ST-002 collision remains documented in CLAIM_EVIDENCE_LEDGER; not renumbered to preserve historical references.

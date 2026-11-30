@@ -188,3 +188,10 @@
 - 갱신 파일: START_HERE, PROJECT_STATUS, MASTER_PLAN, KNOWLEDGE_INDEX, MASTER_REPORT, MASTER_REPORT_INDEX, CLAIM_EVIDENCE_LEDGER, SECURITY_TEST_EVIDENCE_REGISTER, CRA_INTEGRATED_TRACEABILITY_MATRIX, CRA_REQUIREMENTS_TO_SERVO_DRIVE_TRACEABILITY_MATRIX, SESSION_LOG.
 - research_archive, main.py, Gemini 프롬프트, 실행 흐름, workflow 파일, main 브랜치는 변경하지 않았다.
 - 코드/production workflow 변경 및 시험 실행은 수행하지 않았다.
+
+
+## 11. ID consistency audit
+
+- New source IDs SRC-CRA-20261130-001~017 and claim IDs CLM-CRA-20261130-001~020 are unique and date-scoped.
+- New test IDs TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05 and trace IDs TR-23/TR-24 were checked for collisions and are unique in their respective registers.
+- One legacy claim-ID collision remains: ST-002 is assigned to both the general STM32 per-device feature-availability claim and the AN5156 HTML catalog metadata claim. The latter is superseded for current revision selection by the AN5156 Rev15 PDF evidence. It was not renumbered to avoid breaking historical references.

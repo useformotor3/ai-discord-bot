@@ -453,3 +453,5 @@ Report #5 was audited against EUR-Lex Regulation (EU) 2024/2847. File-level verd
 - TI SLAAE29 Rev B, MSPM0 G/L TRM Rev F, MSPM0L222x/L122x Errata Rev D를 확인했다. TI secure boot는 firmware update 관리 전체와 동일하지 않다.
 - 설계 영향은 MCU boot/update, key storage, debug/Flash protection, peripheral errata, PSIRT/SRP 운영으로 추적했다. 신규 시험 TST-MCU-ERR-01, TST-SFI-01/02, TST-OPS-05는 NOT_RUN이다.
 - SKU/주문 코드/실리콘 revision이 없어 제품별 적용성·위험도·기능은 UNVERIFIED다. 본 점검은 법률 또는 제품 적합성 인증을 대체하지 않는다.
+
+- ID integrity: new dated source/claim/test/trace IDs were checked. One legacy ST-002 collision remains documented in the ledger and was not renumbered in this run.

@@ -1247,29 +1247,36 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 
 | Claim ID | Claim | Source IDs | Status | Design / compliance impact |
 |---|---|---|---|---|
-| CLM-CRA-20261130-001 | English CRA corrections R(02) and R(04) change legal cross-references; no direct HW/FW change | SRC-001 | VERIFIED | Legal register and report references only |
-| CLM-CRA-20261130-002 | R(03), R(05), R(06), R(07), R(08) are language-specific corrections and do not change English text | SRC-001 | VERIFIED | Translation consistency only |
-| CLM-CRA-20261130-003 | EHDS Article 104 amendments apply from 2027-03-26 and concern high-risk AI/EHR-related cases | SRC-002 | VERIFIED | No direct servo-drive change identified |
-| CLM-CRA-20261130-004 | Annex III MCU categories require product/core-function analysis; embedded MCU alone does not determine final servo-drive category | SRC-004 | VERIFIED at legal-category level | SKU and product purpose remain UNVERIFIED |
-| CLM-CRA-20261130-005 | Regulation 2026/881 governs CSIRT dissemination delay, not manufacturer reporting deadlines | SRC-005 | VERIFIED | PSIRT/CSIRT handling procedure |
-| CLM-CRA-20261130-006 | COM(2026)590 proposes a procurement-related CRA Article 5 amendment but is not binding | SRC-006 | VERIFIED | No current product design change |
-| CLM-CRA-20261130-007 | CRA guidance is published as OJ C/2026/6013; EUR-Lex adoption reference is C(2026)7851 | SRC-007 | VERIFIED for publication metadata | July-to-November body delta UNVERIFIED |
-| CLM-CRA-20261130-008 | Commission FAQ v1.4 includes FAQ 5.5 on open-source software stewards; no fixed universal support-period minimum is stated | SRC-007 | VERIFIED | Support-period justification and OSS governance |
-| CLM-CRA-20261130-009 | SRP FAQ 26 warns of a 72-hour counter calculation mismatch and missing AEV Final Report counter | SRC-008 | VERIFIED | Internal legal deadline clock must not depend on SRP UI counter |
-| CLM-CRA-20261130-010 | SRP FAQ Q34/Q35 add cancellation and ENISA EUVD/CVE contact guidance; AR Manual v1.3 is current page version | SRC-008 | VERIFIED for visible page content; v1.3 delta UNVERIFIED | PSIRT roles and escalation |
-| CLM-CRA-20261130-011 | EN 304 623 and EN 304 625 remain in post-Public-Enquiry review/approval schedule | SRC-009 | VERIFIED for ETSI work programme state | Boot manager/network interface design watch; no conformity presumption claimed |
-| CLM-CRA-20261130-012 | ST AN5156 Rev 15 expands/updates STM32 security coverage including STM32G5 | SRC-010 | VERIFIED | Secure boot, debug, key, lifecycle feature matrix |
-| CLM-CRA-20261130-013 | ST AN4992 Rev 20 adds STM32U3 Step 8 for factory-wrapped private-key provisioning in user Flash | SRC-011 | VERIFIED | Conditional manufacturing key-provisioning impact |
-| CLM-CRA-20261130-014 | ST AN5056 Rev 10 adds ITCM/TCM ELF/image-generation handling in Section 7.5 | SRC-012 | VERIFIED | Conditional firmware image packaging impact |
-| CLM-CRA-20261130-015 | ST AN6007 Rev 10 updates XML file/appendix formats; AN4838 remains Rev 11 | SRC-013, SRC-014 | VERIFIED | Tooling/configuration compatibility; no new AN4838 revision |
-| CLM-CRA-20261130-016 | ST ES0565 catalog Rev 9 and static PDF Rev 7 conflict | SRC-014 | PARTIAL / UNVERIFIED for latest errata content | Do not infer current errata applicability |
-| CLM-CRA-20261130-017 | TI SLAAE29 Rev B adds device-family coverage, 256-byte vector alignment and AESADV DMA element-size data | SRC-015 | VERIFIED | Linker, bootloader and crypto-DMA review |
-| CLM-CRA-20261130-018 | TI G/L TRM Rev F and MSPM0L222x/L122x Errata Rev D are current listed references; errata updates affect peripheral/Flash/clock/reset review | SRC-016, SRC-017 | VERIFIED for metadata and listed errata changes | Conditional MCU regression testing |
-| CLM-CRA-20261130-019 | Product SKU, ST MCU order code, TI MSPM0 order code and silicon revision are absent; product-specific features/risk/errata remain UNVERIFIED | SRC-010~017 | UNVERIFIED by design gate | No feature or risk conclusion may be asserted |
-| CLM-CRA-20261130-020 | No test was executed in this source-watch run; all newly registered tests remain NOT_RUN | SRC-001~017 | VERIFIED | No PASS claims |
+| CLM-CRA-20261130-001 | English CRA corrections R(02) and R(04) change legal cross-references; no direct HW/FW change | SRC-CRA-20261130-001 | VERIFIED | Legal register and report references only |
+| CLM-CRA-20261130-002 | R(03), R(05), R(06), R(07), R(08) are language-specific corrections and do not change English text | SRC-CRA-20261130-001 | VERIFIED | Translation consistency only |
+| CLM-CRA-20261130-003 | EHDS Article 104 amendments apply from 2027-03-26 and concern high-risk AI/EHR-related cases | SRC-CRA-20261130-002 | VERIFIED | No direct servo-drive change identified |
+| CLM-CRA-20261130-004 | Annex III MCU categories require product/core-function analysis; embedded MCU alone does not determine final servo-drive category | SRC-CRA-20261130-004 | VERIFIED at legal-category level | SKU and product purpose remain UNVERIFIED |
+| CLM-CRA-20261130-005 | Regulation 2026/881 governs CSIRT dissemination delay, not manufacturer reporting deadlines | SRC-CRA-20261130-005 | VERIFIED | PSIRT/CSIRT handling procedure |
+| CLM-CRA-20261130-006 | COM(2026)590 proposes a procurement-related CRA Article 5 amendment but is not binding | SRC-CRA-20261130-006 | VERIFIED | No current product design change |
+| CLM-CRA-20261130-007 | CRA guidance is published as OJ C/2026/6013; EUR-Lex adoption reference is C(2026)7851 | SRC-CRA-20261130-007 | VERIFIED for publication metadata | July-to-November body delta UNVERIFIED |
+| CLM-CRA-20261130-008 | Commission FAQ v1.4 includes FAQ 5.5 on open-source software stewards; no fixed universal support-period minimum is stated | SRC-CRA-20261130-007 | VERIFIED | Support-period justification and OSS governance |
+| CLM-CRA-20261130-009 | SRP FAQ 26 warns of a 72-hour counter calculation mismatch and missing AEV Final Report counter | SRC-CRA-20261130-008 | VERIFIED | Internal legal deadline clock must not depend on SRP UI counter |
+| CLM-CRA-20261130-010 | SRP FAQ Q34/Q35 add cancellation and ENISA EUVD/CVE contact guidance; AR Manual v1.3 is current page version | SRC-CRA-20261130-008 | VERIFIED for visible page content; v1.3 delta UNVERIFIED | PSIRT roles and escalation |
+| CLM-CRA-20261130-011 | EN 304 623 and EN 304 625 remain in post-Public-Enquiry review/approval schedule | SRC-CRA-20261130-009 | VERIFIED for ETSI work programme state | Boot manager/network interface design watch; no conformity presumption claimed |
+| CLM-CRA-20261130-012 | ST AN5156 Rev 15 expands/updates STM32 security coverage including STM32G5 | SRC-CRA-20261130-010 | VERIFIED | Secure boot, debug, key, lifecycle feature matrix |
+| CLM-CRA-20261130-013 | ST AN4992 Rev 20 adds STM32U3 Step 8 for factory-wrapped private-key provisioning in user Flash | SRC-CRA-20261130-011 | VERIFIED | Conditional manufacturing key-provisioning impact |
+| CLM-CRA-20261130-014 | ST AN5056 Rev 10 adds ITCM/TCM ELF/image-generation handling in Section 7.5 | SRC-CRA-20261130-012 | VERIFIED | Conditional firmware image packaging impact |
+| CLM-CRA-20261130-015 | ST AN6007 Rev 10 updates XML file/appendix formats; AN4838 remains Rev 11 | SRC-CRA-20261130-013, SRC-CRA-20261130-014 | VERIFIED | Tooling/configuration compatibility; no new AN4838 revision |
+| CLM-CRA-20261130-016 | ST ES0565 catalog Rev 9 and static PDF Rev 7 conflict | SRC-CRA-20261130-014 | PARTIAL / UNVERIFIED for latest errata content | Do not infer current errata applicability |
+| CLM-CRA-20261130-017 | TI SLAAE29 Rev B adds device-family coverage, 256-byte vector alignment and AESADV DMA element-size data | SRC-CRA-20261130-015 | VERIFIED | Linker, bootloader and crypto-DMA review |
+| CLM-CRA-20261130-018 | TI G/L TRM Rev F and MSPM0L222x/L122x Errata Rev D are current listed references; errata updates affect peripheral/Flash/clock/reset review | SRC-CRA-20261130-016, SRC-CRA-20261130-017 | VERIFIED for metadata and listed errata changes | Conditional MCU regression testing |
+| CLM-CRA-20261130-019 | Product SKU, ST MCU order code, TI MSPM0 order code and silicon revision are absent; product-specific features/risk/errata remain UNVERIFIED | SRC-CRA-20261130-010~017 | UNVERIFIED by design gate | No feature or risk conclusion may be asserted |
+| CLM-CRA-20261130-020 | No test was executed in this source-watch run; all newly registered tests remain NOT_RUN | SRC-CRA-20261130-001~017 | VERIFIED | No PASS claims |
 
 ### Legacy evidence reconciliation
 
 - Previous ST AN5156 Rev 14 record is superseded for current-document selection by SRC-CRA-20261130-010 (PDF Rev 15).
 - Previous ST AN4992 Rev 19 record is superseded for current-document selection by SRC-CRA-20261130-011 (PDF Rev 20).
 - Existing legacy identifier collisions were not renumbered in this run to avoid breaking historical references. New source/claim IDs use the unique 20261130 namespace. Re-run the duplicate-ID audit before any global ledger renumbering.
+
+
+### ID consistency audit — 2026-11-30
+
+- New source IDs SRC-CRA-20261130-001~017 and claim IDs CLM-CRA-20261130-001~020 are unique and use a date-scoped namespace.
+- New test IDs TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05 and trace IDs TR-23/TR-24 were checked for collisions and are unique in their respective registers.
+- One legacy claim-ID collision remains: ST-002 is assigned to both the general STM32 per-device feature-availability claim and the AN5156 HTML catalog metadata claim. The latter is now superseded for current revision selection by the AN5156 Rev15 PDF evidence. The legacy rows were not renumbered in this run to avoid breaking historical references; a controlled global ID migration is a separate task.
