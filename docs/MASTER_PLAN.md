@@ -934,3 +934,26 @@ CRA 입문부터 서보 드라이브 설계·구현·시험·취약점 관리까
 6. 우선순위: Article 14 신고 범위·기한/수신자 → Article 13(8)/(9) 지원기간·업데이트 보관 → Annex I Part II(8) 무상 업데이트 및 예외 → SBOM → Article 7/Annex III 분류.
 7. 기술 주장은 ST/TI 정확한 주문 코드, 데이터시트·RM·errata·보안/안전 매뉴얼로 검증한다. 제품 SKU가 없으면 적용성 UNVERIFIED.
 8. 코드·운영 workflow는 이번 범위 밖이다. main.py, Gemini prompt, run.yml, 운영 코드와 main branch를 수정하지 않는다. merge/rebase/sync 금지.
+
+
+---
+
+## 2026-11-30 후속 계획 (CRA only)
+
+### P0 — 제품별 적용성 게이트 해소
+1. 최종 서보 드라이브 SKU/모델명과 intended use, 시장 출시 형태(완제품/부분완성기계/부품)를 확정한다.
+2. ST MCU 전체 주문 코드와 silicon revision, TI MSPM0 선택 여부 및 주문 코드를 확보한다.
+3. 해당 주문 코드의 최신 datasheet, reference manual, errata, security application note를 다시 대조한다. 제품 페이지의 카탈로그 버전과 PDF 내부 revision history가 다르면 둘 다 보존하고 제조사 최신 파일을 재취득한다.
+4. MCU 보안 기능(secure boot, debug authentication, key storage, monotonic counter, AES/TRNG/PKA, TrustZone/RDP, Flash protection)을 데이터시트/RM/errata로 확인하기 전까지 기능을 구현된 것으로 주장하지 않는다.
+
+### P1 — 설계 및 시험 준비
+1. ST SFI/bootloader 및 TI CSC secure-boot/update 경계를 실제 펌웨어 구조에 매핑한다. Secure boot가 firmware update 전체를 대체한다고 가정하지 않는다.
+2. TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02의 상세 절차·입력·합격 기준을 선택 MCU에 맞게 구체화한다. 아직 모든 항목은 NOT_RUN이다.
+3. SRP Primary/Secondary AR, CSIRT 지정, 24h/72h/Final Report, EUVD/CVE, 오류 제출 취소, SRP 장애 시 fallback을 포함한 PSIRT tabletop을 수행할 준비를 한다. 내부 deadline clock은 실제 awareness time을 기준으로 한다.
+4. ETSI EN 304 623/625의 최종 승인 및 OJ 인용 여부를 다음 주간 점검에서 재확인한다.
+
+### P2 — 규제·표준 유지관리
+1. Commission guidance OJ C/2026/6013의 공식 PDF를 확보해 2026-07-27 배포본과 조항별 diff를 수행한다.
+2. ENISA AR User Manual v1.3과 v1.2 공개본을 확보해 변경점을 비교한다.
+3. ST ES0565 Rev9 PDF/카탈로그 불일치를 해소한다.
+4. CRA corrigenda, EHDS Article 104 적용일, 2026/881 및 관련 정오표, COM(2026)590 입법 절차 상태를 추적한다.

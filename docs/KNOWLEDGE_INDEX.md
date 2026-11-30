@@ -369,3 +369,14 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - ENISA FAQ: https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions — Updated 2026-10-15.
 - ST AN5156 Rev14 (June 2026): https://www.st.com/content/st_com/en/technical-documents/an5156-introduction-to-security-for-stm32-mcus-stmicroelectronics.html
 - ST AN4992 Rev19 (July 2026): https://www.st.com/content/st_com/en/technical-documents/an4992-introduction-to-secure-firmware-install-sfi-for-stm32-mcus-stmicroelectronics.html — supported MCU list 확인 전에는 SFI 기능을 특정 SKU에 적용하지 않는다.
+
+
+---
+
+## 2026-11-30 주간 공식 자료 점검
+
+- [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md) — EUR-Lex 정오표/관련 규정, Commission 가이드·FAQ, ENISA SRP, ETSI Work Programme, ST STM32 및 TI MSPM0 문서 버전·영향·미확인 사항.
+- Evidence namespace: SRC-CRA-20261130-001~017; CLM-CRA-20261130-001~020.
+- Traceability: TR-23 MCU 보안/errata 증거, TR-24 Article 14 SRP 운영.
+- New test IDs: TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05 — 모두 NOT_RUN.
+- 제품 SKU와 MCU 주문 코드가 없으므로 기능·위험·errata 적용성은 UNVERIFIED.

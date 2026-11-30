@@ -1056,3 +1056,20 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 - 공식 자료: EUR-Lex Regulation (EU) 2024/2847; Commission C(2026) 5252 (2026-07-27, non-binding); ENISA SRP FAQ updated 2026-10-15, SRP v1.3 upgrade 2026-11-04 후 문서 갱신 중; ST AN5156 Rev14 (2026-06), AN4992 Rev19 (2026-07).
 - main.py 및 run.yml의 main branch blob이 #10 기준선 이후 변경됨: main.py `86a7731...`→`f28dbc5...`; run.yml `65a8cad...`→`743c230...`. 이번 실행은 main 파일을 읽기만 했고 변경하지 않았다. 작업 브랜치 main.py는 `9979527...`, run.yml은 `65a8cad...`.
 - 작업 브랜치의 문서만 갱신한다. main.py, Gemini prompt, run.yml, 운영 코드 변경 금지. merge/rebase/sync 금지. 테스트/CI 미실행.
+
+
+---
+
+## 2026-11-30 공식 자료 점검
+
+**상태:** 공식 자료 점검 완료 / 제품별 적용성은 UNVERIFIED / 시험 미실시.
+
+- 상세 결과: [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md)
+- 법령: CRA 2024/2847의 영어 정오표 R(02), R(04) 및 최신 언어판 정오표 R(08)을 반영했다. EHDS 개정과 관련 위임·시행규정의 적용 범위를 구분했다.
+- Commission/ENISA: OJ C/2026/6013 게재를 확인했다. ENISA SRP FAQ의 72시간 카운터 제한과 Q34/Q35 운영 변경을 PSIRT 작업에 반영해야 한다.
+- 표준: ETSI EN 304 623/625는 2026-11-29 기준 Public Enquiry 이후 검토 단계다. OJ 인용/적합성 추정은 확인되지 않았다.
+- ST: AN5156 Rev15, AN4992 Rev20, AN6007 Rev10 PDF 내부 개정 이력을 확인했다. 카탈로그와 PDF의 버전 불일치는 증거등록부에 기록했다.
+- TI: SLAAE29 Rev B, G/L TRM Rev F, MSPM0L222x/L122x Errata Rev D를 확인했다.
+- 미확인: 제품 SKU, ST MCU 주문 코드, TI MSPM0 주문 코드, silicon revision, 실제 하드웨어/펌웨어 구성.
+- 시험: TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05는 NOT_RUN. 기존 시험도 이번 실행에서 수행하지 않았다.
+- 저장소 반영: cra-project-foundation에 문서 전용 변경을 반영했다. research_archive, 코드, production workflow, main은 수정하지 않았다.

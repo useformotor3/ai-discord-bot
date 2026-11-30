@@ -229,3 +229,12 @@
 - #10 P0: vulnerability handling, CVD, free security updates and Article 14 reporting. Queue status NEW / NOT_YET_AUDITED; file UNVERIFIED.
 - No final report conclusion or product-specific requirement is promoted from this pre-memo. Full Pass A/B/C remains pending.
 - Details and official-source locators: [CRA_ARCHIVE_AUDIT_QUEUE.md](CRA_ARCHIVE_AUDIT_QUEUE.md).
+
+
+---
+
+## 2026-11-30 official source watch
+
+- [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md)
+- Evidence: [CLAIM_EVIDENCE_LEDGER](CLAIM_EVIDENCE_LEDGER.md), SRC-CRA-20261130-001~017 / CLM-CRA-20261130-001~020.
+- Test/traceability links: [SECURITY_TEST_EVIDENCE_REGISTER](SECURITY_TEST_EVIDENCE_REGISTER.md), [CRA_INTEGRATED_TRACEABILITY_MATRIX](CRA_INTEGRATED_TRACEABILITY_MATRIX.md), [CRA_REQUIREMENTS_TO_SERVO_DRIVE_TRACEABILITY_MATRIX](CRA_REQUIREMENTS_TO_SERVO_DRIVE_TRACEABILITY_MATRIX.md).

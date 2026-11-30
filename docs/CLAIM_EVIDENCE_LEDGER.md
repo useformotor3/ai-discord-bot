@@ -1215,3 +1215,61 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 - Legacy claim namespace: 99 original claims with 99 candidate crosswalk references (references are not new ID definitions).
 - Entire Ledger definitions: 57 file records +357 new atomic claims +99 legacy claims = **513 unique CRA-ARCH IDs**, duplicate definitions 0.
 - Across 357 new atomic claims, 355 reference at least one CRA-REQ ID; two quote-accuracy-only claims from #8–#62 reference the evidence-governance ID. Legacy crosswalks remain CANDIDATE pending independent review.
+
+
+---
+
+## 2026-11-30 Weekly Official Source Watch
+
+### Source register
+
+| Source ID | Official source / version / date | Exact official URL | Verification |
+|---|---|---|---|
+| SRC-CRA-20261130-001 | Regulation (EU) 2024/2847, consolidated text 2024-11-20; corrigenda R(01)~R(08), latest R(08) 2026-10-09 | [Base text](https://eur-lex.europa.eu/eli/reg/2024/2847/2024-11-20/eng); [R01](https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2024-12-05/oj/eng); [R02](https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2025-07-02/oj/eng); [R04](https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2025-10-17/oj/eng); [R08](https://eur-lex.europa.eu/eli/reg/2024/2847/corrigendum/2026-10-09/oj/sl) | VERIFIED for official metadata and identified correction locations; language-only R03/R05/R06/R07/R08 do not change English text |
+| SRC-CRA-20261130-002 | Regulation (EU) 2025/327, EHDS, Article 104 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng) | VERIFIED; application date 2027-03-26 |
+| SRC-CRA-20261130-003 | Commission Delegated Regulation (EU) 2025/1535 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg_del/2025/1535/oj/eng) | VERIFIED; L-category vehicle exclusion context |
+| SRC-CRA-20261130-004 | Commission Implementing Regulation (EU) 2025/2392 | [EUR-Lex](https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng) | VERIFIED for technical category descriptions; product classification still SKU/core-function dependent |
+| SRC-CRA-20261130-005 | Commission Delegated Regulation (EU) 2026/881 and German corrigendum | [Act](https://eur-lex.europa.eu/eli/reg_del/2026/881/oj/eng); [DE corrigendum](https://eur-lex.europa.eu/eli/reg_del/2026/881/corrigendum/2026-06-09/oj/de) | VERIFIED; delay of dissemination, not manufacturer reporting deadline |
+| SRC-CRA-20261130-006 | COM(2026)590 Public Procurement Act proposal | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590) | VERIFIED as proposal; not binding |
+| SRC-CRA-20261130-007 | Commission CRA Guidance and FAQ v1.4 | [Guidance page](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation); [OJ C/2026/6013](https://eur-lex.europa.eu/eli/C/2026/6013/oj/eng); [FAQ file](https://ec.europa.eu/newsroom/dae/redirection/document/123307) | PARTIAL: publication/version metadata verified; July-to-November guidance text diff UNVERIFIED |
+| SRC-CRA-20261130-008 | ENISA CRA SRP FAQ and AR User Manual v1.3 | [SRP](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp); [FAQ](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions); [AR Manual](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/cra-srp-ar-user-manual) | VERIFIED for visible FAQ and version metadata; v1.3-to-v1.2 diff UNVERIFIED |
+| SRC-CRA-20261130-009 | ETSI CRA vertical standards Work Programme, 2026-11-29, v2.3.3 | [ETSI Work Programme](https://portal.etsi.org/webapp/WorkProgram/TUBEReport.asp?SearchPage=TRUE&butExpertSearch=Search&includeNonActiveTB=FALSE&optDisplay=ALL&qCLUSTER=19&qEND_CURRENT_STATUS_CODE=11+WI%3BM58&qINCLUDE_MOVED_ON=&qREPORT_TYPE=TUBE&qSORT=TB&qSTOP_FLG=N&titleType=all); [ETSI announcement](https://www.etsi.org/newsroom/press-releases/etsi-launches-approval-process-for-17-european-standards-supporting-the-cyber-resilience-act/) | VERIFIED for live work-item status; OJ citation not located |
+| SRC-CRA-20261130-010 | ST AN5156 Rev 15, 2026-10-05 | [Official PDF](https://www.st.com/resource/en/application_note/an5156-introduction-to-security-for-stm32-mcus-stmicroelectronics.pdf) | VERIFIED by PDF revision history; HTML catalog is stale at Rev 14 |
+| SRC-CRA-20261130-011 | ST AN4992 Rev 20, 2026-11-02 | [Official PDF](https://www.st.com/resource/en/application_note/an4992-secure-firmware-install-sfi-on-stm32-mcus-stmicroelectronics.pdf) | VERIFIED by PDF revision history; HTML catalog is stale at Rev 19 |
+| SRC-CRA-20261130-012 | ST AN5056 Rev 10, 2026-04-17 | [Official PDF](https://www.st.com/resource/en/application_note/dm00414677-integration-guide-for-the-x-cube-sbsfu-stm32cube-expansion-package-stmicroelectronics.pdf) | VERIFIED; Section 7.5 ITCM/TCM image handling |
+| SRC-CRA-20261130-013 | ST AN6007 Rev 10, 2026-11-18 | [Official PDF](https://www.st.com/resource/en/application_note/an6007-getting-started-with-stirot-st-immutable-root-of-trust-for-stm32h5-mcus-stmicroelectronics.pdf) | VERIFIED by PDF revision history; HTML catalog is stale at Rev 9 |
+| SRC-CRA-20261130-014 | ST AN4838 Rev 11, RM0481 Rev 6, DS14258 Rev 6, ES0565 catalog Rev 9 | [AN4838](https://www.st.com/resource/en/application_note/an4838-introduction-to-memory-protection-unit-management-on-stm32-mcus-stmicroelectronics.pdf); [RM0481](https://www.st.com/resource/en/reference_manual/dm00733993-.pdf); [DS14258](https://www.st.com/resource/en/datasheet/stm32h563ig.pdf); [ES0565](https://www.st.com/resource/en/errata_sheet/es0565-stm32h562xx563xx573xx-device-errata-stmicroelectronics.pdf) | PARTIAL: RM0481 current Rev 6 metadata/PDF verified; ES0565 catalog Rev 9 conflicts with static PDF Rev 7; DS14258 is representative only |
+| SRC-CRA-20261130-015 | TI SLAAE29 Rev B, 2026-08-27 | [Official PDF](https://www.ti.com/lit/an/slaae29b/slaae29b.pdf) | VERIFIED by revision history |
+| SRC-CRA-20261130-016 | TI MSPM0 G-Series TRM SLAU846 Rev F and L-Series TRM SLAU847 Rev F | [G-Series TRM](https://www.ti.com/document-viewer/lit/html/SLAU846); [L-Series TRM](https://www.ti.com/document-viewer/lit/html/SLAU847) | VERIFIED for product-page version/date; full revision delta UNVERIFIED |
+| SRC-CRA-20261130-017 | TI MSPM0L222x/L122x Errata SLAZ755 Rev D and representative MSPM0 product documentation | [Errata](https://www.ti.com/lit/pdf/SLAZ755); [MSPM0G3105](https://www.ti.com/product/MSPM0G3105); [MSPM0L2228](https://www.ti.com/product/MSPM0L2228); [MSPM0G5117](https://www.ti.com/product/MSPM0G5117); [MSPM0G1518](https://www.ti.com/product/MSPM0G1518) | VERIFIED for listed version metadata; applicability UNVERIFIED without order code |
+
+### Claim register
+
+| Claim ID | Claim | Source IDs | Status | Design / compliance impact |
+|---|---|---|---|---|
+| CLM-CRA-20261130-001 | English CRA corrections R(02) and R(04) change legal cross-references; no direct HW/FW change | SRC-001 | VERIFIED | Legal register and report references only |
+| CLM-CRA-20261130-002 | R(03), R(05), R(06), R(07), R(08) are language-specific corrections and do not change English text | SRC-001 | VERIFIED | Translation consistency only |
+| CLM-CRA-20261130-003 | EHDS Article 104 amendments apply from 2027-03-26 and concern high-risk AI/EHR-related cases | SRC-002 | VERIFIED | No direct servo-drive change identified |
+| CLM-CRA-20261130-004 | Annex III MCU categories require product/core-function analysis; embedded MCU alone does not determine final servo-drive category | SRC-004 | VERIFIED at legal-category level | SKU and product purpose remain UNVERIFIED |
+| CLM-CRA-20261130-005 | Regulation 2026/881 governs CSIRT dissemination delay, not manufacturer reporting deadlines | SRC-005 | VERIFIED | PSIRT/CSIRT handling procedure |
+| CLM-CRA-20261130-006 | COM(2026)590 proposes a procurement-related CRA Article 5 amendment but is not binding | SRC-006 | VERIFIED | No current product design change |
+| CLM-CRA-20261130-007 | CRA guidance is published as OJ C/2026/6013; EUR-Lex adoption reference is C(2026)7851 | SRC-007 | VERIFIED for publication metadata | July-to-November body delta UNVERIFIED |
+| CLM-CRA-20261130-008 | Commission FAQ v1.4 includes FAQ 5.5 on open-source software stewards; no fixed universal support-period minimum is stated | SRC-007 | VERIFIED | Support-period justification and OSS governance |
+| CLM-CRA-20261130-009 | SRP FAQ 26 warns of a 72-hour counter calculation mismatch and missing AEV Final Report counter | SRC-008 | VERIFIED | Internal legal deadline clock must not depend on SRP UI counter |
+| CLM-CRA-20261130-010 | SRP FAQ Q34/Q35 add cancellation and ENISA EUVD/CVE contact guidance; AR Manual v1.3 is current page version | SRC-008 | VERIFIED for visible page content; v1.3 delta UNVERIFIED | PSIRT roles and escalation |
+| CLM-CRA-20261130-011 | EN 304 623 and EN 304 625 remain in post-Public-Enquiry review/approval schedule | SRC-009 | VERIFIED for ETSI work programme state | Boot manager/network interface design watch; no conformity presumption claimed |
+| CLM-CRA-20261130-012 | ST AN5156 Rev 15 expands/updates STM32 security coverage including STM32G5 | SRC-010 | VERIFIED | Secure boot, debug, key, lifecycle feature matrix |
+| CLM-CRA-20261130-013 | ST AN4992 Rev 20 adds STM32U3 Step 8 for factory-wrapped private-key provisioning in user Flash | SRC-011 | VERIFIED | Conditional manufacturing key-provisioning impact |
+| CLM-CRA-20261130-014 | ST AN5056 Rev 10 adds ITCM/TCM ELF/image-generation handling in Section 7.5 | SRC-012 | VERIFIED | Conditional firmware image packaging impact |
+| CLM-CRA-20261130-015 | ST AN6007 Rev 10 updates XML file/appendix formats; AN4838 remains Rev 11 | SRC-013, SRC-014 | VERIFIED | Tooling/configuration compatibility; no new AN4838 revision |
+| CLM-CRA-20261130-016 | ST ES0565 catalog Rev 9 and static PDF Rev 7 conflict | SRC-014 | PARTIAL / UNVERIFIED for latest errata content | Do not infer current errata applicability |
+| CLM-CRA-20261130-017 | TI SLAAE29 Rev B adds device-family coverage, 256-byte vector alignment and AESADV DMA element-size data | SRC-015 | VERIFIED | Linker, bootloader and crypto-DMA review |
+| CLM-CRA-20261130-018 | TI G/L TRM Rev F and MSPM0L222x/L122x Errata Rev D are current listed references; errata updates affect peripheral/Flash/clock/reset review | SRC-016, SRC-017 | VERIFIED for metadata and listed errata changes | Conditional MCU regression testing |
+| CLM-CRA-20261130-019 | Product SKU, ST MCU order code, TI MSPM0 order code and silicon revision are absent; product-specific features/risk/errata remain UNVERIFIED | SRC-010~017 | UNVERIFIED by design gate | No feature or risk conclusion may be asserted |
+| CLM-CRA-20261130-020 | No test was executed in this source-watch run; all newly registered tests remain NOT_RUN | SRC-001~017 | VERIFIED | No PASS claims |
+
+### Legacy evidence reconciliation
+
+- Previous ST AN5156 Rev 14 record is superseded for current-document selection by SRC-CRA-20261130-010 (PDF Rev 15).
+- Previous ST AN4992 Rev 19 record is superseded for current-document selection by SRC-CRA-20261130-011 (PDF Rev 20).
+- Existing legacy identifier collisions were not renumbered in this run to avoid breaking historical references. New source/claim IDs use the unique 20261130 namespace. Re-run the duplicate-ID audit before any global ledger renumbering.

@@ -581,3 +581,17 @@ Read [Cross-document Reconciliation](docs/CROSS_DOCUMENT_RECONCILIATION_2026-11-
 - 전 항목 NEW/NOT_YET_AUDITED, 파일 UNVERIFIED. 전체 Pass A/B/C 미완료.
 - main.py/run.yml은 main에서 기준선 이후 변경이 관찰되었지만 이번 실행에서 수정하지 않았다. main 보호 파일 변경 내역은 PROJECT_STATUS와 2026-11-17 SESSION_LOG를 확인한다.
 - 다음 작업은 대기열 P0부터 Pass A→B→C. 제품별 적용성은 법령 문언 검증과 분리한다.
+
+
+---
+
+## Latest verified source-watch state — 2026-11-30
+
+- Latest detailed report: [CRA Official Source Watch 2026-11-30](docs/CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md)
+- Current work branch: cra-project-foundation
+- Start HEAD: da0e68b0edb0836f5604dd7a23bd11b20594ef10
+- CRA-only scope retained. Legal corrections, Commission/ENISA guidance, ETSI standardization status, ST and TI MCU documents were checked against official sources.
+- Main findings: ST AN5156 Rev15 / AN4992 Rev20 / AN6007 Rev10 are newer than their HTML catalog metadata; TI SLAAE29 Rev B and MSPM0 TRM Rev F are confirmed; ENISA SRP FAQ exposes a 72-hour counter mismatch that must not replace the legal clock.
+- Product SKU and MCU order codes are still absent; product-specific MCU capabilities, risk, errata applicability and final product classification remain UNVERIFIED.
+- New tests TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02 and TST-OPS-05 are NOT_RUN. No PASS claims.
+- research_archive, main.py, Gemini prompts, execution flow, production workflows and main were not modified.

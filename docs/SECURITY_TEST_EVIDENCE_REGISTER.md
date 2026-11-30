@@ -132,3 +132,17 @@
 | TST-ERASE-02 | TH-19 | 제품이 다른 제품/시스템으로 데이터 전송을 지원하는 경우 전송·수신 경로 및 목적지 검증 | 전송 데이터의 기밀성·무결성·진본성 보호, 의도한 목적지 확인, 실패 시 안전한 처리 | transfer flow, package hash, authenticated channel trace, destination verification log | NOT_RUN |
 | TST-ERASE-03 | TH-19 | erase/transfer 도중 전원 차단·리셋·통신 중단 주입 | 부분 삭제/부분 전송 상태가 노출되지 않고 안전한 재개·재시도 또는 정의된 실패 상태로 전이 | power/network fault trace, state log, post-fault storage verification | NOT_RUN |
 | TST-ERASE-04 | TH-19 | Annex II(8)(d) secure decommissioning 및 사용자 데이터 제거 지침 검토/사용성 tabletop | 한국어 사용자 지침으로 안전한 폐기와 데이터 제거 절차를 재현 가능하게 설명 | manual revision, review checklist, tabletop record | NOT_RUN |
+
+
+---
+
+## 2026-11-30 source-watch test additions — NOT RUN
+
+| Test ID | Threat ID | Test purpose | Pass criteria | Evidence required | Status |
+|---|---|---|---|---|---|
+| TST-MCU-ERR-01 | TH-01 / TH-08 / TH-10 / TH-11 | 선택된 MCU 주문 코드·silicon revision을 최신 제조사 errata와 대조하고, secure boot/Flash/option bytes/debug/GPIO/PWM/SPI/I2C/clock/reset/DMA 영향과 workaround를 식별한 뒤 관련 regression을 설계·실행한다. | 선택 MCU의 적용 errata가 누락 없이 매핑되고, 적용 workaround가 구현되며, 관련 회귀 결과가 기록되거나 N/A 근거가 승인됨 | 정확한 주문 코드, silicon revision, 최신 datasheet/RM/errata, errata-to-block map, regression logs | NOT_RUN — SKU/stepping 미확보 |
+| TST-SFI-01 | TH-01 / TH-11 / TH-12 | 적용 가능한 ST SFI 또는 동등한 제조 프로비저닝 절차에서 image signing/encryption, key wrapping, factory/device key provisioning, option bytes 및 image packaging을 검증한다. | 승인된 이미지/키만 설치되고, 평문 개인키 노출이 없으며, 대상 MCU/Flash map/boot configuration과 image metadata가 일치함 | SFI package, signing/encryption manifest, key custody log, option-byte dump, build/package logs | NOT_RUN — ST MCU 주문 코드 미확보; SFI 지원 여부 UNVERIFIED |
+| TST-SFI-02 | TH-01 / TH-04 / TH-12 | SFI/secure boot/update 경로의 변조 이미지, 잘못된 서명, 다운그레이드, 전원 차단, 재시도 및 RMA/recovery를 검증한다. | 무결성 실패 이미지가 실행되지 않고, rollback 정책이 적용되며, 전원 차단 후 안전하게 복구되고 비인가 복구 경로가 없음 | fault-injection logs, boot logs, version counter evidence, recovery/RMA procedure | NOT_RUN — 대상 MCU/boot architecture 미확정 |
+| TST-OPS-05 | TH-17 | ENISA SRP 절차 tabletop: Primary/Secondary AR, CDaC 선택, 24h/72h/Final Report, SRP 카운터 차이, outage fallback, 잘못 제출한 통지의 취소, EUVD/CVE 연락을 검증한다. | 내부 기한이 awareness time/mitigation availability에 맞게 계산되고, 역할·승인·에스컬레이션·SRP 제출 증거가 보존됨 | tabletop minutes, deadline calculation sheet, AR role matrix, sample notification, escalation record | NOT_RUN — 조직별 AR/CSIRT 정보 미확보 |
+
+No test above has been executed. Do not convert NOT_RUN to PASS without an attached result and independent review.

@@ -194,3 +194,16 @@
 - P1-12 (Annex I Part I(2)(l)): 증거 열에 TST-LOG-01/02를 명시한다. 시험은 로그 무결성·접근통제·포화 시 동작 검증이며, 특정 tamper-proof 기술/보존기간을 법령이 지정한다는 뜻이 아니다.
 - P1-13 (Annex I Part I(2)(m), Annex II(8)(d)): 증거 열에 TST-ERASE-01..04를 명시한다. TST-NVM-01..03은 저장 데이터 무결성/접근통제/전원차단 시험이므로 secure erase 증거를 대체하지 않는다.
 - P1-13의 두 법적 결과를 구분한다: (a) 모든 데이터·설정의 안전하고 쉬운 영구 제거, (b) 데이터가 다른 제품/시스템으로 전송될 수 있는 경우 안전한 전송. 사용자 폐기 지침은 Annex II(8)(d).
+
+
+---
+
+## 2026-11-30 vendor-document and SRP cross-reference
+
+| Cross-reference | CRA clauses | Servo-drive block / activity | Test IDs | Current status |
+|---|---|---|---|---|
+| MCU-ERRATA | Article 13; Annex I Part I/II | MCU silicon stepping, Flash/option bytes, debug, GPIO/PWM, SPI/I2C, DMA, clock/reset; vendor errata applicability and workaround verification | TST-MCU-ERR-01, TST-NVM-01/03, TST-DBG-01/02, TST-SNS-01/03, TST-AVL-01, TST-CMD-01/04 | UNVERIFIED / NOT_RUN |
+| MCU-SFI | Article 13; Annex I Part I/II | Secure firmware installation, image signing/encryption, wrapped-key provisioning, secure boot, rollback and recovery | TST-SFI-01/02, TST-UPD-01~06, TST-KEY-01~03 | UNVERIFIED / NOT_RUN |
+| SRP-OPS | Articles 14, 16, 17 | PSIRT intake, 24h/72h/Final Report clock, AR/CSIRT roles, SRP outage/cancellation, EUVD/CVE coordination | TST-OPS-03, TST-OPS-05, TST-SUP-02, TST-OPS-04 | NOT_RUN |
+
+The references above supplement the existing traceability rows TR-23 and TR-24. They do not assert that a specific ST or TI security feature exists in the selected product.

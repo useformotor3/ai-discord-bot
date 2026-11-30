@@ -128,3 +128,15 @@
 | TR-12B | CRA-REQ-SECURE-DATA-TRANSFER-001 | Transfer flow, destination authentication, TST-ERASE-02 |
 | TR-12C | CRA-REQ-USER-INSTRUCTIONS-001 | Annex II(8)(d) Korean decommissioning guide, TST-ERASE-04 |
 | TR-11A | CRA-REQ-SECURITY-LOGGING-001 | TST-LOG-01/02, event taxonomy, bounded queue/overflow test |
+
+
+---
+
+## 2026-11-30 additions — official source watch
+
+| Trace ID | CRA clauses / evidence basis | Servo-drive HW/FW or process block | Test IDs | Status |
+|---|---|---|---|---|
+| TR-23 | Article 13; Annex I Part I and Part II; Annex III / Implementing Regulation (EU) 2025/2392 | MCU boot ROM/secure boot, bootloader/update manager, Flash/option bytes, debug port, key storage, crypto/DMA, GPIO/PWM, SPI/I2C, clock/reset; exact MCU security capability and errata mapping | TST-MCU-ERR-01, TST-SFI-01/02, TST-UPD-01~06, TST-DBG-01/02, TST-KEY-01~03, TST-NVM-01~03 | UNVERIFIED — product SKU, MCU order code and silicon revision absent; new tests NOT_RUN |
+| TR-24 | Articles 14, 16, 17; Commission Delegated Regulation (EU) 2026/881; ENISA SRP FAQ / AR Manual | PSIRT, vulnerability intake, SBOM/component tracking, incident triage, SRP Assigned Representative roles, CSIRT coordination, EUVD/CVE and notification clock | TST-OPS-03, TST-OPS-05, TST-SUP-02, TST-OPS-04 | NOT_RUN — organizational AR/CSIRT assignments and tabletop evidence absent |
+
+The source-watch findings are not proof of implementation or conformity. Product-specific applicability remains UNVERIFIED.

@@ -437,3 +437,19 @@ Report #4 was audited against the official EUR-Lex text. File-level verdict: CON
 ## 2026-11-14 main-only report #5 audit
 
 Report #5 was audited against EUR-Lex Regulation (EU) 2024/2847. File-level verdict: CONFLICT; Raw Text Quote reuse 0/2. It repeats the secure-by-default/initial-auth/port-hardening topic in #2/#4 and adds no new Canonical Requirement. It also misattributes manufacturer obligations to Article 10 (the relevant manufacturer obligations are Article 13) and mislabels Annex I Part I(2)(a)/(b)/(j). See [audit record](ARCHIVE_MANUAL_AUDIT_MAIN_ONLY_5_2026-11-14.md).
+
+
+---
+
+## 2026-11-30 — 공식 자료 주간 점검 결과
+
+상세 근거와 공식 URL은 [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md), 출처·클레임 ID는 [CLAIM_EVIDENCE_LEDGER](CLAIM_EVIDENCE_LEDGER.md)에 기록했다.
+
+- CRA 2024/2847의 영어 정오표 R(02)/R(04)와 최신 언어판 정오표 R(08)을 분리했다. 이후 언어별 정정은 영어 본문과 제품 HW/FW 설계 변경으로 확대 해석하지 않았다.
+- Commission guidance의 OJ C/2026/6013 게재를 확인했으나, 7월 배포본과 11월 OJ 게재본의 본문 diff는 UNVERIFIED로 남겼다.
+- ENISA SRP FAQ의 72시간 카운터가 실제 인지시점과 일치하지 않을 수 있음을 기록했다. 법정 기한은 제조자 내부 clock으로 관리해야 한다.
+- ETSI EN 304 623 boot managers와 EN 304 625 network interfaces는 2026-11-29 기준 검토/승인 단계다. OJ 인용 전에는 presumption of conformity로 사용하지 않는다.
+- ST AN5156 Rev15, AN4992 Rev20, AN6007 Rev10의 PDF 내부 revision history가 HTML 카탈로그보다 최신임을 확인했다. ST ES0565 Rev9 카탈로그와 Rev7 정적 PDF의 불일치는 UNVERIFIED로 보존했다.
+- TI SLAAE29 Rev B, MSPM0 G/L TRM Rev F, MSPM0L222x/L122x Errata Rev D를 확인했다. TI secure boot는 firmware update 관리 전체와 동일하지 않다.
+- 설계 영향은 MCU boot/update, key storage, debug/Flash protection, peripheral errata, PSIRT/SRP 운영으로 추적했다. 신규 시험 TST-MCU-ERR-01, TST-SFI-01/02, TST-OPS-05는 NOT_RUN이다.
+- SKU/주문 코드/실리콘 revision이 없어 제품별 적용성·위험도·기능은 UNVERIFIED다. 본 점검은 법률 또는 제품 적합성 인증을 대체하지 않는다.
