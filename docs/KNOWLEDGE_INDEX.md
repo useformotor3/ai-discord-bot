@@ -376,9 +376,22 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 ## 2026-11-30 주간 공식 자료 점검
 
 - [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md) — EUR-Lex 정오표/관련 규정, Commission 가이드·FAQ, ENISA SRP, ETSI Work Programme, ST STM32 및 TI MSPM0 문서 버전·영향·미확인 사항.
-- Evidence namespace: SRC-CRA-20261130-001~017; CLM-CRA-20261130-001~020.
-- Traceability: TR-23 MCU 보안/errata 증거, TR-24 Article 14 SRP 운영.
-- New test IDs: TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02, TST-OPS-05 — 모두 NOT_RUN.
+- Evidence namespace: SRC-CRA-20261130-001~021; CLM-CRA-20261130-001~027.
+- Traceability: TR-23 MCU 보안/errata, TR-24 Article 14 SRP 운영, TR-25 component due diligence/support/update lifecycle.
+- Test IDs: TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 — 모두 NOT_RUN.
 - 제품 SKU와 MCU 주문 코드가 없으므로 기능·위험·errata 적용성은 UNVERIFIED.
 
 - ID integrity note: new dated SRC/CLM IDs and TST/TR IDs are unique; one historical ST-002 collision is documented, not silently renumbered.
+
+## 2026-11-30 second-pass source verification and claim corrections
+
+- [Commission CRA FAQ v1.4](https://ec.europa.eu/newsroom/dae/redirection/document/123307), 2026-09-04:
+  - §4.5.2: Article 13(8) support period is at least five years, except where expected use is less than five years; industrial control systems are often used significantly longer.
+  - §4.3.3: automatic installation may not be applicable to products primarily integrated as components or professional/industrial products where users would not reasonably expect automatic updates or automatic installation may disrupt operations. Security updates must still be provided without delay and securely, with vulnerability information.
+  - §4.4.2: component due diligence may include CE/DoC, security-update history, EUVD/public vulnerability records, SBOM, support period, intended purpose and risk-appropriate fuzz/penetration/firmware/side-channel/red-team/network-traffic/sensor-spoofing tests. These are examples, not a mandatory fixed test suite.
+- [ST ES0565 Rev 9 PDF](https://www.st.com/resource/en/errata_sheet/es0565-stm32h562xx563xx573xx-device-errata-stmicroelectronics.pdf), 2026-11-02: current PDF revision is Rev 9; HTML page remains Rev 8. Rev 9 adds silicon device variant 4 to Tables 2 and 3. Product-specific H5 applicability remains UNVERIFIED.
+- TI comparison documents: Gx51x datasheet SLASFA2C Rev C (2026-09-01), G errata SLAZ758E Rev E (2026-07-28), G TRM SLAU846F Rev F (2026-11-05), L222x/L122x datasheet SLASF94A Rev A (2024-10-01), L errata SLAZ755D Rev D (2026-07-30), L TRM SLAU847F Rev F (2026-03-20), cybersecurity app note SLAAE29B Rev B (2026-08-27). TI remains reference-only; exact product applicability UNVERIFIED.
+- TI errata candidates: G AES_ERR_02 (AES DMA not completing under the stated SYSPLL/MCLK condition), FLASH_ERR_09 (conditional BANK1 protection/bank erase), KEYSTORE_ERR_01 (use STATUS.VALID for key-slot validity); L CPU_ERR_04 (cache/HardFault recovery) and conditional FLASH_ERR_09. Do not assume every advisory applies to every device in a family.
+- Commission guidance identifiers: C(2026) 6013 on the Commission page; EUR-Lex record C/2026/7851; OJ C/2026/6013 dated 2026-11-17; CELEX 52026XC06013. The July-to-November body diff remains UNVERIFIED.
+- New evidence: SRC-CRA-20261130-018~021; claims CLM-CRA-20261130-021~027; tests TST-MCU-ERR-02/TST-COMP-01; trace TR-25.
+- No product SKU, ST MCU order code, silicon revision, SFSP version, expected service life or BOM is known. Product-specific features, classification, risk and errata applicability remain UNVERIFIED. All tests remain NOT_RUN.

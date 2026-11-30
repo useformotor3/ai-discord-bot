@@ -2,7 +2,7 @@
 
 > 저장소: useformotor3/ai-discord-bot  
 > 작업 브랜치: cra-project-foundation  
-> 마지막 확인일: 2026-11-15
+> 마지막 확인일: 2026-11-30
 
 ## 목적/범위
 CRA를 모르는 개발자가 서보 드라이브 개발에 적용할 수 있는 공개 근거 기반 실무 지침과 통합 보고서 구축. CRA 전용이며 SIL 3 벤치마킹 제외. ST MCU 우선, TI 비교. Public 저장소에는 공개 자료만 저장.
@@ -1076,3 +1076,15 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 
 
 - ID audit (2026-11-30): new SRC/CLM/TST/TR IDs are unique. One legacy ST-002 collision remains documented in CLAIM_EVIDENCE_LEDGER; not renumbered to preserve historical references.
+
+## 2026-11-30 second-pass official-source verification
+
+- Commission FAQ v1.4 §4.5.2를 직접 확인해 기존 support-period 요약을 정정했다. Article 13(8)의 최소 5년은 기본 하한이며, 예상 사용기간이 5년 미만인 경우에만 해당 예상 사용기간으로 단축된다. 산업 제어 시스템은 5년보다 훨씬 오래 사용될 수 있다.
+- FAQ §4.3.3에 따라 산업 환경에서 자동 설치가 합리적으로 기대되지 않거나 운용을 방해할 수 있는 경우 자동 업데이트 설치가 적용되지 않을 수 있다. 다만 취약점 안내, 보안 업데이트의 지체 없는 제공 및 안전한 배포는 유지된다.
+- FAQ §4.4.2의 구성요소 due-diligence 예시(CE/DoC, update history, EUVD, SBOM, support period, fuzz/penetration/firmware/side-channel/red-team/network-traffic/sensor-spoofing)를 서보 드라이브 구성요소 검토에 연결했다.
+- ST ES0565 PDF Rev 9 (2026-11-02)를 직접 확인했다. Rev 9는 device variant 4를 Table 2/3에 추가한다. HTML 페이지는 Rev 8로 뒤처진다. 실제 MCU 적용성은 UNVERIFIED.
+- TI 비교 범위에 G-Series Errata SLAZ758E Rev E, L-Series Errata SLAZ755D Rev D, G/L datasheets 및 TRM Rev F를 보강했다. AES/DMA, KEYSTORE, Flash protection, cache/HardFault 관련 errata를 보안 부팅·업데이트·키 저장 회귀 후보에 연결했다. TI는 참고자료일 뿐 프로젝트 MCU로 간주하지 않는다.
+- Commission guidance 식별자를 정정했다: C(2026) 6013, EUR-Lex record C/2026/7851, OJ C/2026/6013 (2026-11-17), CELEX 52026XC06013. July-to-November 본문 diff는 UNVERIFIED.
+- 새 출처 SRC-CRA-20261130-018~021, 새 클레임 CLM-CRA-20261130-021~027, 새 시험 TST-MCU-ERR-02/TST-COMP-01, 새 trace TR-25를 등록했다. 시험은 전부 NOT_RUN.
+- 제품 SKU, ST MCU 주문 코드, silicon revision, SFSP version, 제품 서비스 수명, BOM이 없으므로 제품별 기능·위험·분류·errata 적용성은 UNVERIFIED.
+- 문서 전용 변경만 작업 브랜치에 반영한다. research_archive, main.py, Gemini 프롬프트, 실행 흐름, production workflow, main은 변경하지 않으며 병합/CI/시험을 수행하지 않는다.

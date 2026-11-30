@@ -207,3 +207,14 @@
 | SRP-OPS | Articles 14, 16, 17 | PSIRT intake, 24h/72h/Final Report clock, AR/CSIRT roles, SRP outage/cancellation, EUVD/CVE coordination | TST-OPS-03, TST-OPS-05, TST-SUP-02, TST-OPS-04 | NOT_RUN |
 
 The references above supplement the existing traceability rows TR-23 and TR-24. They do not assert that a specific ST or TI security feature exists in the selected product.
+
+## 13. 2026-11-30 second-pass — support/update lifecycle and component due diligence
+
+| Requirement / evidence item | Exact CRA / official guidance basis | Servo-drive implementation boundary | Test / evidence link | Current status |
+|---|---|---|---|---|
+| SUPPORT-PERIOD-02 | Article 13(8); Commission FAQ v1.4 §4.5.1–4.5.2 | Set a support period of at least five years unless expected use is shorter than five years; industrial control products may reasonably require longer. Record intended use, expected service life, user expectations, product nature and support of core integrated components. | TST-COMP-01; support-period rationale; supplier support records | UNVERIFIED — product service life and SKU absent |
+| UPDATE-INDUSTRIAL-01 | Annex I Part I(2)(c); Annex I Part II(2),(7),(8); Commission FAQ v1.4 §4.3.3 | Automatic installation may not be appropriate for components/professional or industrial environments where users would not reasonably expect it or it may interrupt operation. Keep vulnerability notice, secure distribution and security updates without delay; provide maintenance-window/approval controls. | TST-UPD-01~06; TST-OPS-05; update policy and release records | UNVERIFIED / NOT_RUN |
+| COMPONENT-DUE-01 | Article 13(5); Recital 34; Commission FAQ v1.4 §4.4.1–4.4.2 | Risk-based due diligence for MCU, bootloader, RTOS, crypto library, fieldbus stack, network interface and feedback-sensor components. Check CE/DoC where applicable, update history, EUVD, SBOM, support period and intended purpose; select appropriate security testing. | TST-COMP-01; component inventory/SBOM, supplier evidence, vulnerability search, selected test reports | NOT_RUN |
+| MCU-ERRATA-SEC-01 | Article 13(2); Annex I Part I(2)(f); Annex I Part II(2),(7) | Map exact silicon errata to secure boot, image verification, key store, Flash protection, bank/slot switching, debug lifecycle and recovery. Vendor examples from TI MSPM0 are reference-only; project MCU is ST and remains unidentified. | TST-MCU-ERR-01/02, TST-SFI-01/02, TST-NVM-01/03 | UNVERIFIED / NOT_RUN |
+
+**해석 경계:** Commission FAQ의 예시 시험 방법은 위험기반 due diligence 선택을 돕는 것이며, 모든 서보 드라이브에 fuzz/penetration/side-channel/red-team/sensor-spoofing 시험을 각각 법적으로 강제한다는 뜻이 아니다. 자동 업데이트 예외는 보안 업데이트의 지체 없는 제공·안전한 배포 의무를 제거하지 않는다.

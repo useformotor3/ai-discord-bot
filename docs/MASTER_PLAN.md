@@ -955,5 +955,24 @@ CRA 입문부터 서보 드라이브 설계·구현·시험·취약점 관리까
 ### P2 — 규제·표준 유지관리
 1. Commission guidance OJ C/2026/6013의 공식 PDF를 확보해 2026-07-27 배포본과 조항별 diff를 수행한다.
 2. ENISA AR User Manual v1.3과 v1.2 공개본을 확보해 변경점을 비교한다.
-3. ST ES0565 Rev9 PDF/카탈로그 불일치를 해소한다.
+3. [x] ES0565 문서 revision 확인: 직접 PDF Rev 9(2026-11-02), HTML 페이지 Rev 8. [ ] 실제 ST MCU 주문 코드/silicon/SFSP별 errata 적용성을 확인한다.
 4. CRA corrigenda, EHDS Article 104 적용일, 2026/881 및 관련 정오표, COM(2026)590 입법 절차 상태를 추적한다.
+
+## 2026-11-30 second-pass follow-up plan — CRA only
+
+### P0 — product/component applicability
+1. 서보 드라이브 모델/SKU, intended purpose, 제품 경계(완제품/부품/부분완성기계), 예상 서비스 수명과 시장 출시 형태를 확정한다.
+2. ST MCU 전체 주문 코드, silicon revision, SFSP version, 활성 보안 기능과 실제 Flash/boot layout을 확보한다. 제품별 기능/errata는 이 자료 전까지 UNVERIFIED.
+3. BOM/SBOM, bootloader, RTOS, crypto library, fieldbus/network stack, feedback-sensor supplier, 각 구성요소의 support/update history와 EUVD/CVE 상태를 수집한다.
+
+### P1 — design/test readiness
+1. Article 13(8) 최소 5년 하한과 산업 제품의 더 긴 예상 사용기간을 반영해 지원기간 산정 근거를 작성한다. Article 13(9)의 보안 업데이트 가용성 보존기간은 별도 추적한다.
+2. 자동 설치가 산업 운용을 방해할 수 있는 경우 승인/maintenance-window 기반 update workflow를 설계하되, 보안 업데이트의 지체 없는 제공·안전한 배포·사용자 통지는 유지한다.
+3. TST-COMP-01로 구성요소 due diligence를, TST-MCU-ERR-02로 정확한 MCU의 AES/DMA/KEYSTORE/Flash/cache/reset errata 회귀를 준비한다. 둘 다 NOT_RUN이며 MCU/BOM 확정 전 실행하지 않는다.
+4. TST-SFI-01/02와 TST-UPD-01~06을 선택된 ST MCU의 실제 부트/업데이트 구조에 맞춰 구체화한다. Secure boot가 업데이트 전 과정을 대체한다고 가정하지 않는다.
+
+### P2 — unresolved official-source comparisons
+1. Commission guidance C(2026) 6013의 2026-07-27 배포본과 2026-11-17 OJ 게재본의 전체 본문 diff를 확보한다.
+2. ENISA AR User Manual v1.3과 v1.2의 공개 원문 diff를 확보한다.
+3. ETSI EN 304 623/625 최종 승인과 OJ 인용 여부를 다음 주간 점검에서 재확인한다.
+4. TI TRM SLAU846F/SLAU847F의 전체 revision diff는 정확한 TI SKU가 정해질 때까지 UNVERIFIED로 유지한다.

@@ -595,3 +595,15 @@ Read [Cross-document Reconciliation](docs/CROSS_DOCUMENT_RECONCILIATION_2026-11-
 - Product SKU and MCU order codes are still absent; product-specific MCU capabilities, risk, errata applicability and final product classification remain UNVERIFIED.
 - New tests TST-MCU-ERR-01, TST-SFI-01, TST-SFI-02 and TST-OPS-05 are NOT_RUN. No PASS claims.
 - research_archive, main.py, Gemini prompts, execution flow, production workflows and main were not modified.
+
+## 2026-11-30 second-pass verified source-watch state
+
+- Follow-up baseline HEAD: f66198d04d66043d7cc9b17e4f29c477ae0d373c on cra-project-foundation.
+- Detailed report: [CRA Official Source Watch 2026-11-30](docs/CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md); source/claim evidence: [CLAIM_EVIDENCE_LEDGER](docs/CLAIM_EVIDENCE_LEDGER.md).
+- Important correction: Commission FAQ v1.4 confirms the Article 13(8) five-year support-period floor (shorter only where expected use is under five years); industrial control products often require longer support. Automatic update installation may be inapplicable in industrial environments, but security updates must still be provided without delay and securely.
+- ST ES0565 current direct PDF is Rev 9 (2026-11-02); the HTML page is still Rev 8. H5 product applicability remains UNVERIFIED.
+- TI comparison documents now include G-Series Errata Rev E, L-Series Errata Rev D, G/L datasheets and G/L TRM Rev F. TI remains reference-only; no TI MCU selection is established.
+- New evidence IDs: SRC-CRA-20261130-018~021; new claims CLM-CRA-20261130-021~027.
+- New tests TST-MCU-ERR-02 and TST-COMP-01, plus TST-MCU-ERR-01, TST-SFI-01/02 and TST-OPS-05, are all NOT_RUN.
+- Product SKU, ST MCU order code, silicon revision, SFSP version, product service life and BOM remain missing; product-specific features, classification and risk remain UNVERIFIED.
+- No research_archive, main.py, Gemini prompt, execution flow, production workflow or main-branch change. No merge, CI or hardware test was performed.

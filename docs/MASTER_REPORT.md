@@ -455,3 +455,31 @@ Report #5 was audited against EUR-Lex Regulation (EU) 2024/2847. File-level verd
 - SKU/주문 코드/실리콘 revision이 없어 제품별 적용성·위험도·기능은 UNVERIFIED다. 본 점검은 법률 또는 제품 적합성 인증을 대체하지 않는다.
 
 - ID integrity: new dated source/claim/test/trace IDs were checked. One legacy ST-002 collision remains documented in the ledger and was not renumbered in this run.
+
+## 2026-11-30 — 공식 자료 2차 검증 및 정정
+
+이번 추가 검증은 첫 2026-11-30 주간 점검의 문서 식별자·제조사 revision·설계 영향 중 불일치/누락을 바로잡은 것이다. 상세 출처와 claim IDs는 [CRA Official Source Watch](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md)와 [Claim Evidence Ledger](CLAIM_EVIDENCE_LEDGER.md)를 참조한다.
+
+### 법령·Commission 해석
+
+- Commission FAQ v1.4 §4.5.2는 Article 13(8)의 최소 지원기간을 5년으로 확인한다. 예상 사용기간이 5년 미만이면 해당 예상 사용기간에 대응한다. 산업 제어 시스템은 5년보다 훨씬 오래 사용될 수 있으므로 5년을 상한이나 목표로 사용하지 않는다.
+- §4.3.3은 구성요소로 통합될 제품 및 자동 설치가 산업 운용을 방해할 수 있는 전문/산업 제품에서 자동 업데이트 설치가 적용되지 않을 수 있음을 설명한다. 그러나 취약점 안내, 보안 업데이트의 지체 없는 제공, 안전한 배포 의무는 유지된다.
+- §4.4.2의 risk-based component due diligence 예시를 MCU, bootloader, RTOS, crypto library, fieldbus/network stack, feedback sensor 공급망에 연결했다.
+- Commission guidance 식별자는 C(2026) 6013 (Commission page), C/2026/7851 (EUR-Lex record), OJ C/2026/6013 (2026-11-17), CELEX 52026XC06013으로 정정했다. 7월 배포본과 11월 OJ 게재본의 전체 본문 diff는 UNVERIFIED다.
+
+### 제조사 자료 정정·보강
+
+- ST ES0565의 현재 직접 PDF는 Rev 9, 2026-11-02다. HTML 기술문서 페이지는 Rev 8로 뒤처진다. Rev 9는 Table 2/3에 device variant 4를 추가하며, Rev 9 자체가 새로운 보안 errata를 추가한 것은 아니다. H5 특정 silicon/SFSP 적용성은 UNVERIFIED다.
+- TI MSPM0 G-Series Errata SLAZ758E Rev E(2026-07-28), L-Series Errata SLAZ755D Rev D(2026-07-30), G/L 데이터시트와 TRM Rev F를 추가 검증했다. G-Series AES/DMA/Flash/key-store, L-Series cache/HardFault/Flash/key-store advisories를 boot/update, crypto verification, protected NVM 및 recovery 시험 후보에 연결했다. TI는 비교자료일 뿐 프로젝트 MCU로 간주하지 않는다.
+- ST AN5156/AN4992/AN5056의 직접 PDF URL을 교정했다. PDF revision history를 현재 revision 증거로 사용하고, 뒤처진 HTML 카탈로그 표시는 별도 기록한다.
+
+### 설계·시험 영향
+
+- Article 13(8)/(9), Annex I Part I(2)(c), Part II(2),(7),(8): support period와 security-update availability를 분리 관리하고, 산업 환경에서 controlled maintenance-window installation을 허용하되 security update 배포·사용자 통지를 지연하지 않는다.
+- Article 13(5), Recital 34: 제3자 구성요소 due diligence를 SBOM, update history, EUVD, support period, intended purpose 및 위험기반 보안시험으로 구체화한다.
+- Article 13 risk assessment와 Annex I Part I(2)(f)/Part II(2),(7): MCU AES/DMA, KEYSTORE, Flash protection, bank/slot switching, cache/HardFault recovery, reset/power-loss 조건을 정확한 silicon errata와 연결한다.
+- 새 시험 TST-COMP-01과 TST-MCU-ERR-02를 등록하고 TR-25에 연결했다. 둘 다 NOT_RUN이며, 실행한 시험은 없다.
+
+### 상태 경계
+
+제품 SKU, ST MCU 주문 코드, silicon revision, SFSP version, BOM 및 예상 서비스 수명이 없다. 따라서 제품별 보안 기능·위험도·errata 적용성·최종 분류는 UNVERIFIED다. 어떤 시험도 PASS로 표시하지 않았다. 변경은 cra-project-foundation 브랜치의 문서·증거·추적성 파일에만 한정한다.
