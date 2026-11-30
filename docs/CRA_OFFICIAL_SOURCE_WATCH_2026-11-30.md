@@ -19,7 +19,7 @@
 6. **표준화:** ETSI Work Programme 2026-11-29판에서 EN 304 623(boot managers)과 EN 304 625(physical/virtual network interfaces)는 Public Enquiry 이후 검토 단계다. 2026-10-30 목표일은 지났지만 이 두 항목은 아직 최종 승인 일정이 남아 있다. OJ 인용/추정적 적합성(presumption of conformity)은 확인되지 않아 사용 근거로 삼지 않는다.
 7. **ST:** AN5156 Rev15(2026-10-05), AN4992 Rev20(2026-11-02), AN6007 Rev10(2026-11-18)이 PDF 내부 개정 이력에서 확인되었다. 세 문서의 HTML 카탈로그 표기는 각각 Rev14, Rev19, Rev9로 뒤처져 있어 PDF 내부 revision history를 우선 기록했다.
 8. **TI:** SLAAE29B Rev B(2026-08-27), G-Series TRM SLAU846 Rev F(2026-11-05), L-Series TRM SLAU847 Rev F(2026-03-20), G-Series Errata SLAZ758E Rev E(2026-07-28), L-Series Errata SLAZ755D Rev D(2026-07-30), Gx51x datasheet SLASFA2C Rev C(2026-09-01), L222x/L122x datasheet SLASF94A Rev A(2024-10-01)를 확인했다. G-Series Rev E는 AES_ERR_02/DMA_ERR_02/FLASH_ERR_09 등을 갱신하고, L-Series Rev D는 CPU_ERR_04/FLASH_ERR_09/RST_ERR_02 등을 갱신한다. 정확한 주문 코드가 없어 적용성은 UNVERIFIED다.
-9. **시험:** TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05를 등록했으며 모두 NOT_RUN이다.
+9. **시험:** TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05를 등록했으며 모두 NOT_RUN이다.
 
 ## 2. EUR-Lex 법령 및 정오표
 
@@ -192,7 +192,7 @@
 - 시작 HEAD: da0e68b0edb0836f5604dd7a23bd11b20594ef10
 - 출처 ID: SRC-CRA-20261130-001 ~ SRC-CRA-20261130-021
 - 클레임 ID: CLM-CRA-20261130-001 ~ CLM-CRA-20261130-027
-- 시험 ID: TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 (모두 NOT_RUN)
+- 시험 ID: TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 (모두 NOT_RUN)
 - traceability ID: TR-23, TR-24, TR-25
 - 갱신 파일: START_HERE, PROJECT_STATUS, MASTER_PLAN, KNOWLEDGE_INDEX, MASTER_REPORT, MASTER_REPORT_INDEX, CLAIM_EVIDENCE_LEDGER, SECURITY_TEST_EVIDENCE_REGISTER, CRA_INTEGRATED_TRACEABILITY_MATRIX, CRA_REQUIREMENTS_TO_SERVO_DRIVE_TRACEABILITY_MATRIX, SESSION_LOG.
 - research_archive, main.py, Gemini 프롬프트, 실행 흐름, workflow 파일, main 브랜치는 변경하지 않았다.
@@ -202,7 +202,7 @@
 ## 11. ID consistency audit
 
 - New source IDs SRC-CRA-20261130-001~021 and claim IDs CLM-CRA-20261130-001~027 are unique and date-scoped.
-- New test IDs TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 and trace IDs TR-23/TR-24/TR-25 were checked for collisions and are unique in their respective registers.
+- New test IDs TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 and trace IDs TR-23/TR-24/TR-25 were checked for collisions and are unique in their respective registers.
 - One legacy claim-ID collision remains: ST-002 is assigned to both the general STM32 per-device feature-availability claim and the AN5156 HTML catalog metadata claim. The latter is superseded for current revision selection by the AN5156 Rev15 PDF evidence. It was not renumbered to avoid breaking historical references.
 
 ## 12. 2026-11-30 second-pass verification and corrections
@@ -242,7 +242,7 @@ The TI documents are comparison/reference material only. The project has stated 
 |---|---|---|---|
 | Article 13(5); Annex I Part II(1),(2),(7),(8) | MCU, bootloader, RTOS, crypto library, fieldbus stack, feedback sensor and supplier/component inventory | TST-COMP-01, TST-SFI-01/02, TST-UPD-01~06 | High conditional: due diligence and component support/update evidence required; NOT_RUN |
 | Article 13(8),(9); Annex I Part I(2)(c), Part II(2),(7),(8) | Support policy, update manager, authenticated package distribution, maintenance window, customer advisory | TST-COMP-01, TST-UPD-01~06, TST-OPS-05 | High lifecycle impact: at least five years except expected use below five years; industrial use may require longer; NOT_RUN |
-| Article 13 risk assessment; Annex I Part I(2)(f); Part II(2),(7) | MCU AES/DMA, key store, Flash write protection, bank/slot switching, fault recovery, debug lifecycle | TST-MCU-ERR-01/02, TST-SFI-01/02, TST-NVM-01/03, TST-DBG-01/02 | High conditional: vendor errata must be mapped to exact silicon; NOT_RUN |
+| Article 13 risk assessment; Annex I Part I(2)(f); Part II(2),(7) | MCU AES/DMA, key store, Flash write protection, bank/slot switching, fault recovery, debug lifecycle | TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-NVM-01/03, TST-DBG-01/02 | High conditional: vendor errata must be mapped to exact silicon; NOT_RUN |
 | Articles 14, 16, 17; ENISA SRP FAQ | PSIRT, SRP AR, CSIRT, legal deadline clock, cancellation/EUVD/CVE escalation | TST-OPS-05 | Operational; NOT_RUN |
 
 ### 12.6 Remaining UNVERIFIED items

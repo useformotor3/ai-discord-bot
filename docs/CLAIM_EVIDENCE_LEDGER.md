@@ -1294,5 +1294,5 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 ### ID consistency audit — 2026-11-30
 
 - New source IDs SRC-CRA-20261130-001~021 and claim IDs CLM-CRA-20261130-001~027 are unique and use a date-scoped namespace.
-- New test IDs TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 and trace IDs TR-23/TR-24/TR-25 were checked for collisions and are unique in their respective registers.
+- New test IDs TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 and trace IDs TR-23/TR-24/TR-25 were checked for collisions and are unique in their respective registers.
 - One legacy claim-ID collision remains: ST-002 is assigned to both the general STM32 per-device feature-availability claim and the AN5156 HTML catalog metadata claim. The latter is now superseded for current revision selection by the AN5156 Rev15 PDF evidence. The legacy rows were not renumbered in this run to avoid breaking historical references; a controlled global ID migration is a separate task.

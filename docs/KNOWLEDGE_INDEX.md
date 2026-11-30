@@ -378,7 +378,7 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - [CRA Official Source Watch 2026-11-30](CRA_OFFICIAL_SOURCE_WATCH_2026-11-30.md) — EUR-Lex 정오표/관련 규정, Commission 가이드·FAQ, ENISA SRP, ETSI Work Programme, ST STM32 및 TI MSPM0 문서 버전·영향·미확인 사항.
 - Evidence namespace: SRC-CRA-20261130-001~021; CLM-CRA-20261130-001~027.
 - Traceability: TR-23 MCU 보안/errata, TR-24 Article 14 SRP 운영, TR-25 component due diligence/support/update lifecycle.
-- Test IDs: TST-MCU-ERR-01/02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 — 모두 NOT_RUN.
+- Test IDs: TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 — 모두 NOT_RUN.
 - 제품 SKU와 MCU 주문 코드가 없으므로 기능·위험·errata 적용성은 UNVERIFIED.
 
 - ID integrity note: new dated SRC/CLM IDs and TST/TR IDs are unique; one historical ST-002 collision is documented, not silently renumbered.
