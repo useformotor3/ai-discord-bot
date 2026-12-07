@@ -607,3 +607,11 @@ Read [Cross-document Reconciliation](docs/CROSS_DOCUMENT_RECONCILIATION_2026-11-
 - New tests TST-MCU-ERR-02 and TST-COMP-01, plus TST-MCU-ERR-01, TST-SFI-01/02 and TST-OPS-05, are all NOT_RUN.
 - Product SKU, ST MCU order code, silicon revision, SFSP version, product service life and BOM remain missing; product-specific features, classification and risk remain UNVERIFIED.
 - No research_archive, main.py, Gemini prompt, execution flow, production workflow or main-branch change. No merge, CI or hardware test was performed.
+
+
+## 최신 공식 자료 점검 — 2026-12-07
+- [CRA Official Source Watch 2026-12-07](docs/CRA_OFFICIAL_SOURCE_WATCH_2026-12-07.md): EUR-Lex/Commission/ENISA/ST/TI 공식 자료 확인 결과 및 미확인 사항.
+- 신규 확인: STM32G5 공식 카탈로그의 RM0514 v1.0, ES0656/ES0657 v1.0(2026-10-28). AN5156 PDF Rev15(2026-10-05)의 변경 범위를 확인.
+- ENISA AR Manual v1.3은 Article 14 mandatory reporting 흐름을 설명하며 Article 15 voluntary reporting은 초기 플랫폼에서 미지원이라고 명시.
+- TI G-Series Errata 날짜가 과거 기록과 공식 제품 페이지 사이에 불일치하므로 UNVERIFIED로 보류.
+- 제품 SKU/ST MCU 주문 코드가 없어 제품별 적용성 UNVERIFIED, 모든 시험 NOT_RUN. 보호된 코드/운영 파일 및 main은 변경 금지.
