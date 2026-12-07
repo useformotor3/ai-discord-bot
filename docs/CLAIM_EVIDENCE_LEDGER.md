@@ -1296,3 +1296,13 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 - New source IDs SRC-CRA-20261130-001~021 and claim IDs CLM-CRA-20261130-001~027 are unique and use a date-scoped namespace.
 - New test IDs TST-MCU-ERR-01, TST-MCU-ERR-02, TST-SFI-01/02, TST-COMP-01, TST-OPS-05 and trace IDs TR-23/TR-24/TR-25 were checked for collisions and are unique in their respective registers.
 - One legacy claim-ID collision remains: ST-002 is assigned to both the general STM32 per-device feature-availability claim and the AN5156 HTML catalog metadata claim. The latter is now superseded for current revision selection by the AN5156 Rev15 PDF evidence. The legacy rows were not renumbered in this run to avoid breaking historical references; a controlled global ID migration is a separate task.
+
+
+## 2026-12-07 official source watch records
+- SRC-CRA-20261207-001 — EUR-Lex CRA act family review: Regulation 2024/2847 and related 2025/327, 2025/2392, 2026/881. Search-limited no-new-act finding; not exhaustive legislative procedure verification.
+- SRC-CRA-20261207-002 — ENISA SRP FAQ (page updated 2026-10-15) and AR User Manual v1.3 (November 2026; page updated 2026-11-04). Article 15 voluntary reporting not in initial release.
+- SRC-CRA-20261207-003 — ST AN5156 Rev15 (2026-10-05), STM32G5 documentation index RM0514/ES0656/ES0657 v1.0 (2026-10-28). Errata PDF detail not yet inspected.
+- SRC-CRA-20261207-004 — TI MSPM0G3519 and MSPM0L2228 product-documentation indexes. G Errata Rev E publication-date conflict is UNVERIFIED.
+- CLM-CRA-20261207-001 — STM32G5 family documentation is now listed in ST's official catalog; this does not establish project MCU identity or feature applicability (UNVERIFIED).
+- CLM-CRA-20261207-002 — ENISA AR Manual v1.3 states Article 15 voluntary reporting is not available in the initial SRP release (document-level VERIFIED; implementation status should be rechecked before operational use).
+- CLM-CRA-20261207-003 — No newer CRA legal act was confirmed in this limited public search; not a claim that no legislative proposal/procedure exists (UNVERIFIED).
