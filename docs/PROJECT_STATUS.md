@@ -1088,3 +1088,13 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 - 새 출처 SRC-CRA-20261130-018~021, 새 클레임 CLM-CRA-20261130-021~027, 새 시험 TST-MCU-ERR-02/TST-COMP-01, 새 trace TR-25를 등록했다. 시험은 전부 NOT_RUN.
 - 제품 SKU, ST MCU 주문 코드, silicon revision, SFSP version, 제품 서비스 수명, BOM이 없으므로 제품별 기능·위험·분류·errata 적용성은 UNVERIFIED.
 - 문서 전용 변경만 작업 브랜치에 반영한다. research_archive, main.py, Gemini 프롬프트, 실행 흐름, production workflow, main은 변경하지 않으며 병합/CI/시험을 수행하지 않는다.
+
+
+## 2026-12-07 official source watch
+- 상세 결과: [CRA_OFFICIAL_SOURCE_WATCH_2026-12-07.md](CRA_OFFICIAL_SOURCE_WATCH_2026-12-07.md).
+- EUR-Lex CRA 법령/기존 2025/327, 2025/2392, 2026/881을 재확인. 이번 공개 검색에서 신규 개정·정오표·후속 위임/시행규정 확정 증거는 확인하지 못함; exhaustive legislative-procedure audit는 아님.
+- ENISA FAQ 표기 2026-10-15, AR Manual v1.3 November 2026/페이지 갱신 2026-11-04. Article 15 voluntary reporting은 초기 SRP release 미지원.
+- ST: AN5156 Rev15 (2026-10-05) 확인. STM32G5 catalog lists RM0514 v1.0, ES0656/ES0657 v1.0 (2026-10-28); detailed errata PDF content not verified.
+- TI: G3519 datasheet Rev C, TRM Rev F, errata Rev E; L2228 datasheet Rev A, TRM Rev F, errata Rev D. G errata date mismatch (past register vs product page) remains UNVERIFIED.
+- No new product claim promoted to VERIFIED. Product SKU/ST order code/BOM absent; applicability UNVERIFIED. TST-MCU-ERR-02, TST-SFI-01/02, TST-OPS-05 remain NOT_RUN.
+- Document-only update. research_archive, main.py, Gemini prompts, execution flow, production workflow and main untouched; no merge/CI/hardware test.
