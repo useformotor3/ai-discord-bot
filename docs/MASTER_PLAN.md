@@ -976,3 +976,11 @@ CRA 입문부터 서보 드라이브 설계·구현·시험·취약점 관리까
 2. ENISA AR User Manual v1.3과 v1.2의 공개 원문 diff를 확보한다.
 3. ETSI EN 304 623/625 최종 승인과 OJ 인용 여부를 다음 주간 점검에서 재확인한다.
 4. TI TRM SLAU846F/SLAU847F의 전체 revision diff는 정확한 TI SKU가 정해질 때까지 UNVERIFIED로 유지한다.
+
+
+## 2026-12-07 official source watch follow-up
+1. Obtain and inspect the official STM32G5 RM0514, ES0656 and ES0657 PDFs; record exact revision history and security-relevant errata positions before adding silicon-specific claims.
+2. Resolve the TI SLAZ758E publication-date discrepancy by comparing the PDF cover/revision history with TI product-page metadata; do not overwrite prior evidence until reconciled.
+3. Obtain Commission Guidance/FAQ prior and current complete files and perform a paragraph-level diff; likewise obtain ENISA AR Manual v1.2 and compare with v1.3.
+4. Continue monitoring EUR-Lex corrigenda, amendments and delegated/implementing acts. This run did not perform a complete procedure-file audit.
+5. Keep product applicability UNVERIFIED until product SKU, exact ST MCU order code, silicon revision, SFSP version and BOM/SBOM are available. Tests remain NOT_RUN.
