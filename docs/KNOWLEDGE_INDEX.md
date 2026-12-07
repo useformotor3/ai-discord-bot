@@ -395,3 +395,13 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - Commission guidance identifiers: C(2026) 6013 on the Commission page; EUR-Lex record C/2026/7851; OJ C/2026/6013 dated 2026-11-17; CELEX 52026XC06013. The July-to-November body diff remains UNVERIFIED.
 - New evidence: SRC-CRA-20261130-018~021; claims CLM-CRA-20261130-021~027; tests TST-MCU-ERR-02/TST-COMP-01; trace TR-25.
 - No product SKU, ST MCU order code, silicon revision, SFSP version, expected service life or BOM is known. Product-specific features, classification, risk and errata applicability remain UNVERIFIED. All tests remain NOT_RUN.
+
+
+## Official source watch — 2026-12-07
+- [CRA Official Source Watch 2026-12-07](CRA_OFFICIAL_SOURCE_WATCH_2026-12-07.md) is the dated evidence summary.
+- EUR-Lex: [Regulation (EU) 2024/2847](https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng); existing related acts [2025/327](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32025R0327), [2025/2392](https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng), [2026/881](https://eur-lex.europa.eu/eli/reg_del/2026/881/oj/eng). No newer CRA amendment/corrigendum/act confirmed in this limited run.
+- Commission implementation factpage [CRA timeline](https://digital-strategy.ec.europa.eu/en/factpages/cyber-resilience-act-implementation); C(2026) 6013 [guidance page](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation). Full prior/current body diff remains UNVERIFIED.
+- ENISA [SRP FAQ](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) page date 2026-10-15; [AR Manual v1.3 PDF](https://www.enisa.europa.eu/sites/default/files/2026-11/SRP%20-%20User%20Manual%20-%20ARs%20v1.3.pdf), November 2026, page last updated 2026-11-04. Voluntary Article 15 reporting unavailable in initial release.
+- ST [AN5156 Rev15](https://www.st.com/resource/en/application_note/dm00493651.pdf), 2026-10-05. [STM32G5 documentation catalog](https://www.st.com/en/microcontrollers-microprocessors/stm32g5-series/documentation.html) lists RM0514 v1.0 and ES0656/ES0657 v1.0, 2026-10-28. PDF content/errata details still to inspect.
+- TI [MSPM0G3519](https://www.ti.com/product/MSPM0G3519): datasheet Rev C 2026-09-01, TRM Rev F 2026-11-05, Errata Rev E (page date 2026-07-06); [MSPM0L2228](https://www.ti.com/product/MSPM0L2228): datasheet Rev A 2024-10-01, TRM Rev F 2026-03-20, Errata Rev D 2026-07-27. G errata date conflict with previous register remains UNVERIFIED.
+- Product-specific MCU capability/applicability remains UNVERIFIED; tests NOT_RUN.
