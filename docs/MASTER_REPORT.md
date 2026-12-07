@@ -483,3 +483,16 @@ Report #5 was audited against EUR-Lex Regulation (EU) 2024/2847. File-level verd
 ### 상태 경계
 
 제품 SKU, ST MCU 주문 코드, silicon revision, SFSP version, BOM 및 예상 서비스 수명이 없다. 따라서 제품별 보안 기능·위험도·errata 적용성·최종 분류는 UNVERIFIED다. 어떤 시험도 PASS로 표시하지 않았다. 변경은 cra-project-foundation 브랜치의 문서·증거·추적성 파일에만 한정한다.
+
+
+## 2026-12-07 공식 자료 주간 점검
+
+이번 점검의 공식 URL, 버전·날짜, 변경 위치 및 제한은 [CRA Official Source Watch 2026-12-07](CRA_OFFICIAL_SOURCE_WATCH_2026-12-07.md)에 기록했다. EUR-Lex의 CRA 본문과 기존 관련 법령(2025/327, 2025/2392, 2026/881)을 재확인했으나 이번 공개 검색에서 신규 개정·정오표를 확정하지 못했다. 이는 전체 입법절차 자료의 전수감사를 의미하지 않는다.
+
+ST AN5156 PDF Rev15(2026-10-05)는 STM32G5 추가 및 debug/boot/SFI/security feature 설명 변경을 포함한다. ST STM32G5 공식 문서 카탈로그는 RM0514 v1.0, ES0656/ES0657 v1.0(2026-10-28)을 새로 확인할 수 있게 한다. 해당 PDF의 상세 보안 errata는 아직 미검증이므로 특정 MCU 적용을 주장하지 않는다.
+
+TI MSPM0G3519 자료표는 datasheet Rev C, TRM Rev F, Errata Rev E를 표시한다. Errata 발행일이 과거 등록값과 제품페이지 표시 사이에 불일치하므로 날짜는 UNVERIFIED로 유지한다. L2228 자료표는 datasheet Rev A, TRM Rev F, Errata Rev D다.
+
+ENISA AR Manual v1.3은 Article 14 mandatory reporting과 AR 작업흐름을 설명하며 Article 15 voluntary reporting은 초기 SRP 릴리스에서 제공하지 않는다고 명시한다. v1.2 대비 전체 diff는 미완료다.
+
+제품 SKU, 실제 ST MCU 주문 코드, silicon revision, SFSP, BOM/SBOM이 없어 제품별 CRA 분류·위험·MCU 기능·errata 적용성은 UNVERIFIED다. 관련 시험은 모두 NOT_RUN이며 PASS로 승격하지 않는다.
