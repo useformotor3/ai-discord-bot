@@ -1306,3 +1306,15 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 - CLM-CRA-20261207-001 — STM32G5 family documentation is now listed in ST's official catalog; this does not establish project MCU identity or feature applicability (UNVERIFIED).
 - CLM-CRA-20261207-002 — ENISA AR Manual v1.3 states Article 15 voluntary reporting is not available in the initial SRP release (document-level VERIFIED; implementation status should be rechecked before operational use).
 - CLM-CRA-20261207-003 — No newer CRA legal act was confirmed in this limited public search; not a claim that no legislative proposal/procedure exists (UNVERIFIED).
+
+
+## 2026-12-14 official source watch records
+- SRC-CRA-20261214-001 — European Commission conformity-assessment FAQ announcement, published 2026-12-11. Official page confirms publication and intended audience; PDF unavailable in this review, contents/revision UNVERIFIED. https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act
+- SRC-CRA-20261214-002 — TI MSPM0G3519 official documentation listing: SLAU846 G-Series TRM Rev G, 2026-12-09; prior tracked Rev F, 2026-11-05. Revision listing verified; PDF change details UNVERIFIED. https://www.ti.com/product/MSPM0G3519
+- SRC-CRA-20261214-003 — ST STM32 mainstream documentation catalogue listing ES0677 STM32C5 family Errata Rev 2.0, 2026-12-09. PDF details and MCU applicability UNVERIFIED. https://www.st.com/en/microcontrollers-microprocessors/stm32-mainstream-mcus/documentation.html
+- SRC-CRA-20261214-004 — Recheck of EUR-Lex CRA, ENISA SRP FAQ/AR Manual and ST STM32G5 catalogue; limited no-new-revision observations, not exhaustive.
+- CLM-CRA-20261214-001 — Commission conformity-assessment FAQ was officially announced on 2026-12-11; no substantive FAQ interpretation promoted (UNVERIFIED pending PDF).
+- CLM-CRA-20261214-002 — TI official product page lists SLAU846 Rev G dated 2026-12-09; detailed changes and their security significance UNVERIFIED.
+- CLM-CRA-20261214-003 — ST official catalogue lists ES0677 Rev 2.0 dated 2026-12-09; errata applicability UNVERIFIED.
+- CLM-CRA-20261214-004 — Limited current-source recheck did not confirm a newer CRA act, ENISA FAQ/manual revision or STM32G5 document revision; this is not an exhaustive absence claim.
+- TST-CA-01 — planned conformity-assessment evidence/process review after official FAQ PDF acquisition; NOT_RUN.

@@ -496,3 +496,14 @@ TI MSPM0G3519 자료표는 datasheet Rev C, TRM Rev F, Errata Rev E를 표시한
 ENISA AR Manual v1.3은 Article 14 mandatory reporting과 AR 작업흐름을 설명하며 Article 15 voluntary reporting은 초기 SRP 릴리스에서 제공하지 않는다고 명시한다. v1.2 대비 전체 diff는 미완료다.
 
 제품 SKU, 실제 ST MCU 주문 코드, silicon revision, SFSP, BOM/SBOM이 없어 제품별 CRA 분류·위험·MCU 기능·errata 적용성은 UNVERIFIED다. 관련 시험은 모두 NOT_RUN이며 PASS로 승격하지 않는다.
+
+
+## 2026-12-14 공식 자료 주간 점검
+
+Commission은 2026-12-11 CRA conformity-assessment FAQ를 새로 게시했다. 공식 페이지는 문서 목적과 대상(회원국 당국, 제조사, 적합성평가기관)을 확인해 주지만 다운로드 PDF가 이번 점검에서 열리지 않아 질문별 해석과 문서 revision은 UNVERIFIED다. 따라서 CRA Articles 32–51의 해석을 새로 확정하지 않는다.
+
+TI MSPM0G3519 공식 제품 페이지에서 G-Series TRM SLAU846 Rev G(2026-12-09)를 확인했다. 기존 기록 Rev F(2026-11-05)에서 revision이 상승했지만 PDF 본문 diff 및 변경된 register/주변장치 위치는 미검증이다. ST 공식 STM32 mainstream 문서 목록은 ES0677(STM32C5 계열) Rev 2.0(2026-12-09)을 표시한다. 해당 errata PDF의 개별 항목과 프로젝트 MCU 적용성은 미검증이다. STM32G5 RM0514/ES0656/ES0657은 v1.0(2026-10-28) 그대로다.
+
+ENISA SRP FAQ(2026-10-15)와 AR Manual v1.3(November 2026; 페이지 갱신 2026-11-04)은 최신 확인 자료로 유지된다. EUR-Lex CRA 페이지의 current version 날짜는 2024-11-20으로 표시되며, 이번 제한된 검색에서 신규 CRA 개정/정오표를 확정하지 못했다. 전수 입법절차 감사는 아니다.
+
+이번 신규 자료의 설계 영향은 conformity assessment evidence/process, MCU peripheral configuration 및 silicon errata review에 대한 조사 우선순위다. PDF 변경 위치를 확인하지 못했으므로 특정 보안 결함·수정사항을 주장하지 않는다. 신규 계획 시험 TST-CA-01 및 기존 TST-MCU-ERR-02는 NOT_RUN이다. 제품 SKU, ST MCU 주문 코드, silicon revision, SFSP, BOM/SBOM이 없어 제품별 CRA 적용성·위험도·MCU 기능·errata 관련성은 UNVERIFIED다. 상세 링크와 버전표는 [CRA Official Source Watch 2026-12-14](CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md)에 기록했다.

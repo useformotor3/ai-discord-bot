@@ -1098,3 +1098,14 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 - TI: G3519 datasheet Rev C, TRM Rev F, errata Rev E; L2228 datasheet Rev A, TRM Rev F, errata Rev D. G errata date mismatch (past register vs product page) remains UNVERIFIED.
 - No new product claim promoted to VERIFIED. Product SKU/ST order code/BOM absent; applicability UNVERIFIED. TST-MCU-ERR-02, TST-SFI-01/02, TST-OPS-05 remain NOT_RUN.
 - Document-only update. research_archive, main.py, Gemini prompts, execution flow, production workflow and main untouched; no merge/CI/hardware test.
+
+
+## 2026-12-14 official source watch
+- 상세 근거: [CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md](CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md).
+- Commission은 CRA conformity-assessment FAQ를 2026-12-11 게시. 다운로드 PDF 접근 실패로 문서 내부 내용/개정번호/질문별 해석 UNVERIFIED.
+- TI MSPM0G3519 제품 페이지에서 SLAU846 G-Series TRM Rev G(2026-12-09) 확인. 이전 프로젝트 기록 Rev F(2026-11-05) 대비 카탈로그 revision 상승. PDF 본문 diff UNVERIFIED.
+- ST 공식 STM32 mainstream 목록에서 ES0677 STM32C5 계열 Errata Rev 2.0(2026-12-09) 확인. PDF 내부 errata와 프로젝트 MCU 적용성 UNVERIFIED.
+- STM32G5 RM0514/ES0656/ES0657 v1.0(2026-10-28), ENISA FAQ 2026-10-15, AR Manual v1.3(Nov 2026; 페이지 2026-11-04 갱신) 유지.
+- 신규 SRC-CRA-20261214-001~004, CLM-CRA-20261214-001~004. TST-CA-01 계획 상태 NOT_RUN; 기존 시험도 NOT_RUN.
+- EUR-Lex에서 신규 CRA 개정/정오표를 제한된 검색 범위에서 확정하지 못함. 전수 입법절차 감사가 아님.
+- 제품 SKU/ST MCU 주문 코드/BOM 부재로 제품별 적용성·위험·기능·errata 적용성 UNVERIFIED. 문서 전용 작업이며 보호 범위 변경/병합/CI/시험 없음.

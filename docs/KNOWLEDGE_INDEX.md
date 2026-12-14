@@ -405,3 +405,13 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - ST [AN5156 Rev15](https://www.st.com/resource/en/application_note/dm00493651.pdf), 2026-10-05. [STM32G5 documentation catalog](https://www.st.com/en/microcontrollers-microprocessors/stm32g5-series/documentation.html) lists RM0514 v1.0 and ES0656/ES0657 v1.0, 2026-10-28. PDF content/errata details still to inspect.
 - TI [MSPM0G3519](https://www.ti.com/product/MSPM0G3519): datasheet Rev C 2026-09-01, TRM Rev F 2026-11-05, Errata Rev E (page date 2026-07-06); [MSPM0L2228](https://www.ti.com/product/MSPM0L2228): datasheet Rev A 2024-10-01, TRM Rev F 2026-03-20, Errata Rev D 2026-07-27. G errata date conflict with previous register remains UNVERIFIED.
 - Product-specific MCU capability/applicability remains UNVERIFIED; tests NOT_RUN.
+
+
+## Official source watch — 2026-12-14
+- Commission [CRA conformity-assessment FAQ announcement](https://digital-strategy.ec.europa.eu/en/library/frequently-asked-questions-implementation-conformity-assessment-regime-under-cyber-resilience-act), published 2026-12-11. Official page confirms publication/audience; PDF endpoint inaccessible during this run, so document contents and revision metadata are UNVERIFIED.
+- TI [MSPM0G3519 official page](https://www.ti.com/product/MSPM0G3519) lists [SLAU846 G-Series TRM](https://www.ti.com/lit/pdf/SLAU846) Rev G dated 2026-12-09; previous tracked Rev F dated 2026-11-05. Body diff UNVERIFIED.
+- ST [STM32 mainstream documentation index](https://www.st.com/en/microcontrollers-microprocessors/stm32-mainstream-mcus/documentation.html) lists ES0677 STM32C5 errata Rev 2.0, updated 2026-12-09. PDF details and product applicability UNVERIFIED.
+- ST [STM32G5 documentation index](https://www.st.com/en/microcontrollers-microprocessors/stm32g5-series/documentation.html): RM0514 v1.0, ES0656 v1.0 and ES0657 v1.0 dated 2026-10-28; no newer revision observed.
+- ENISA [SRP FAQ](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) remains updated 2026-10-15; [AR Manual v1.3](https://www.enisa.europa.eu/sites/default/files/2026-11/SRP%20-%20User%20Manual%20-%20ARs%20v1.3.pdf) November 2026, page updated 2026-11-04.
+- EUR-Lex [CRA legal act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847): displayed current consolidated version date 2024-11-20. Limited search did not confirm a newer CRA amending/corrigendum act after tracked 2026-10-09 item; not exhaustive.
+- [Full 2026-12-14 watch report](CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md). Product-level applicability remains UNVERIFIED; tests NOT_RUN.

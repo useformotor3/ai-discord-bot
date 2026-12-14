@@ -984,3 +984,11 @@ CRA 입문부터 서보 드라이브 설계·구현·시험·취약점 관리까
 3. Obtain Commission Guidance/FAQ prior and current complete files and perform a paragraph-level diff; likewise obtain ENISA AR Manual v1.2 and compare with v1.3.
 4. Continue monitoring EUR-Lex corrigenda, amendments and delegated/implementing acts. This run did not perform a complete procedure-file audit.
 5. Keep product applicability UNVERIFIED until product SKU, exact ST MCU order code, silicon revision, SFSP version and BOM/SBOM are available. Tests remain NOT_RUN.
+
+
+## 2026-12-14 official source watch follow-up
+1. Acquire the Commission CRA conformity-assessment FAQ PDF from its official download page; record document metadata and compare each relevant question with CRA Articles 32–51 before making any claim.
+2. Acquire TI SLAU846 Rev G and compare against Rev F; capture exact revision-history entries and changed register/peripheral sections. Do not infer changes from catalogue revision alone.
+3. Acquire ST ES0677 Rev 2 PDF and inspect errata IDs, affected device revisions, workarounds and security relevance. Keep it conditional on exact MCU identity.
+4. Keep STM32G5 RM0514/ES0656/ES0657, ENISA FAQ and AR Manual version monitoring active.
+5. Keep all product applicability UNVERIFIED until drive SKU, exact ST MCU order code, silicon revision, SFSP and BOM/SBOM are available. TST-CA-01 and TST-MCU-ERR-02 remain NOT_RUN.

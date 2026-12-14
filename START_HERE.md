@@ -615,3 +615,13 @@ Read [Cross-document Reconciliation](docs/CROSS_DOCUMENT_RECONCILIATION_2026-11-
 - ENISA AR Manual v1.3은 Article 14 mandatory reporting 흐름을 설명하며 Article 15 voluntary reporting은 초기 플랫폼에서 미지원이라고 명시.
 - TI G-Series Errata 날짜가 과거 기록과 공식 제품 페이지 사이에 불일치하므로 UNVERIFIED로 보류.
 - 제품 SKU/ST MCU 주문 코드가 없어 제품별 적용성 UNVERIFIED, 모든 시험 NOT_RUN. 보호된 코드/운영 파일 및 main은 변경 금지.
+
+
+## 최신 공식 자료 점검 — 2026-12-14
+- [CRA Official Source Watch 2026-12-14](docs/CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md): Commission conformity-assessment FAQ 신규 공개, TI SLAU846 Rev G, ST ES0677 Rev 2 목록 확인.
+- Commission FAQ는 2026-12-11 게시 사실만 확인. 공식 다운로드 원문을 확보하지 못해 질문 내용·해석은 UNVERIFIED.
+- TI MSPM0G3519 공식 페이지는 G-Series TRM SLAU846 Rev G, 2026-12-09를 표시(이전 기록 Rev F, 2026-11-05). PDF 변경 위치는 미검증.
+- ST 공식 STM32 mainstream 목록은 ES0677 STM32C5 계열 Errata Rev 2.0, 2026-12-09를 표시. 프로젝트 MCU 적용성은 UNVERIFIED.
+- STM32G5 RM0514/ES0656/ES0657은 v1.0, 2026-10-28 그대로. ENISA FAQ 2026-10-15 및 AR Manual v1.3(Nov 2026) 최신 확인.
+- 신규 출처 SRC-CRA-20261214-001~004, 주장 CLM-CRA-20261214-001~004, 계획 시험 TST-CA-01(NOT_RUN). 모든 시험 NOT_RUN.
+- 제품 SKU/ST MCU 주문 코드/BOM 부재로 제품별 적용성·위험·기능 UNVERIFIED. 보호된 코드/운영 파일과 main은 변경 금지.
