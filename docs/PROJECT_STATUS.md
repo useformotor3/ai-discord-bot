@@ -1109,3 +1109,11 @@ VERIFIED / PARTIALLY_VERIFIED / UNVERIFIED / CONFLICT / OUTDATED / NOT_APPLICABL
 - 신규 SRC-CRA-20261214-001~004, CLM-CRA-20261214-001~004. TST-CA-01 계획 상태 NOT_RUN; 기존 시험도 NOT_RUN.
 - EUR-Lex에서 신규 CRA 개정/정오표를 제한된 검색 범위에서 확정하지 못함. 전수 입법절차 감사가 아님.
 - 제품 SKU/ST MCU 주문 코드/BOM 부재로 제품별 적용성·위험·기능·errata 적용성 UNVERIFIED. 문서 전용 작업이며 보호 범위 변경/병합/CI/시험 없음.
+
+
+## 2026-12-21 source watch
+- TI SLAU846G is opened and its title-page revision string confirms December 2026; exact Rev F→G delta remains UNVERIFIED.
+- ST ES0596 v11.0 (2026-12-15) and SA0094 v1.0 (2026-12-07) are official catalogue metadata only; PDF detail UNVERIFIED.
+- Commission conformity-assessment FAQ published 2026-12-11; official PDF could not be opened. Articles 32–51 interpretation UNVERIFIED.
+- EUR-Lex R(07) German corrigendum (2026-08-06) surfaced; it does not concern English. ENISA access blocked; no-change status UNVERIFIED.
+- New source/claim IDs SRC-CRA-20261221-001~004 / CLM-CRA-20261221-001~004. TST-CA-01 NOT_RUN; product applicability UNVERIFIED.

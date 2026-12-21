@@ -507,3 +507,7 @@ TI MSPM0G3519 공식 제품 페이지에서 G-Series TRM SLAU846 Rev G(2026-12-0
 ENISA SRP FAQ(2026-10-15)와 AR Manual v1.3(November 2026; 페이지 갱신 2026-11-04)은 최신 확인 자료로 유지된다. EUR-Lex CRA 페이지의 current version 날짜는 2024-11-20으로 표시되며, 이번 제한된 검색에서 신규 CRA 개정/정오표를 확정하지 못했다. 전수 입법절차 감사는 아니다.
 
 이번 신규 자료의 설계 영향은 conformity assessment evidence/process, MCU peripheral configuration 및 silicon errata review에 대한 조사 우선순위다. PDF 변경 위치를 확인하지 못했으므로 특정 보안 결함·수정사항을 주장하지 않는다. 신규 계획 시험 TST-CA-01 및 기존 TST-MCU-ERR-02는 NOT_RUN이다. 제품 SKU, ST MCU 주문 코드, silicon revision, SFSP, BOM/SBOM이 없어 제품별 CRA 적용성·위험도·MCU 기능·errata 관련성은 UNVERIFIED다. 상세 링크와 버전표는 [CRA Official Source Watch 2026-12-14](CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md)에 기록했다.
+
+
+## Official source watch — 2026-12-21
+TI SLAU846G official PDF title page states revised December 2026. ST catalogue lists ES0596 v11.0 dated 2026-12-15 and SA0094 v1.0 dated 2026-12-07. Commission conformity-assessment FAQ page confirms publication 2026-12-11; PDF content unavailable. No product-level conclusions are drawn. Details: [weekly watch report](CRA_OFFICIAL_SOURCE_WATCH_2026-12-21.md).

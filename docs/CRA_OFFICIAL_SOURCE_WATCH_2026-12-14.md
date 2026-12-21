@@ -56,3 +56,7 @@ Do not translate a document catalogue revision into a claim that a security defe
 - New source IDs: SRC-CRA-20261214-001~004.
 - New claim IDs: CLM-CRA-20261214-001~004. Claims about uninspected PDF content are explicitly UNVERIFIED.
 - New planned test: TST-CA-01 (NOT_RUN); existing TST-MCU-ERR-02 remains NOT_RUN.
+
+
+## Weekly official source watch — 2026-12-21
+See [CRA Official Source Watch 2026-12-21](CRA_OFFICIAL_SOURCE_WATCH_2026-12-21.md). New observations: TI SLAU846G official PDF title page states revised December 2026; ST ES0596 v11.0 dated 2026-12-15 and SA0094 v1.0 dated 2026-12-07 appear in ST official catalogues; Commission conformity-assessment FAQ published 2026-12-11 but PDF contents remain UNVERIFIED. ENISA retrieval was blocked; no-change status UNVERIFIED. Product applicability UNVERIFIED; tests NOT_RUN.

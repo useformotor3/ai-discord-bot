@@ -625,3 +625,8 @@ Read [Cross-document Reconciliation](docs/CROSS_DOCUMENT_RECONCILIATION_2026-11-
 - STM32G5 RM0514/ES0656/ES0657은 v1.0, 2026-10-28 그대로. ENISA FAQ 2026-10-15 및 AR Manual v1.3(Nov 2026) 최신 확인.
 - 신규 출처 SRC-CRA-20261214-001~004, 주장 CLM-CRA-20261214-001~004, 계획 시험 TST-CA-01(NOT_RUN). 모든 시험 NOT_RUN.
 - 제품 SKU/ST MCU 주문 코드/BOM 부재로 제품별 적용성·위험·기능 UNVERIFIED. 보호된 코드/운영 파일과 main은 변경 금지.
+
+
+## Weekly official-source watch — 2026-12-21
+- [CRA Official Source Watch 2026-12-21](docs/CRA_OFFICIAL_SOURCE_WATCH_2026-12-21.md): TI SLAU846G PDF title page confirms December 2026 revision; ST catalogue lists ES0596 v11.0 (2026-12-15) and SA0094 v1.0 (2026-12-07); Commission conformity FAQ published 2026-12-11 but PDF content remains UNVERIFIED.
+- Product MCU applicability UNVERIFIED; all tests NOT_RUN. Protected code, research_archive and main remain untouched.

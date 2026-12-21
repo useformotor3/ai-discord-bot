@@ -992,3 +992,11 @@ CRA 입문부터 서보 드라이브 설계·구현·시험·취약점 관리까
 3. Acquire ST ES0677 Rev 2 PDF and inspect errata IDs, affected device revisions, workarounds and security relevance. Keep it conditional on exact MCU identity.
 4. Keep STM32G5 RM0514/ES0656/ES0657, ENISA FAQ and AR Manual version monitoring active.
 5. Keep all product applicability UNVERIFIED until drive SKU, exact ST MCU order code, silicon revision, SFSP and BOM/SBOM are available. TST-CA-01 and TST-MCU-ERR-02 remain NOT_RUN.
+
+
+## Next actions — 2026-12-21
+1. Obtain Commission FAQ PDF at https://ec.europa.eu/newsroom/dae/redirection/document/136393 and verify version, Q numbers and Articles 32–51 text.
+2. Compare TI SLAU846 Rev F and Rev G original PDFs; identify exact revision-history entries and any changed security-related registers.
+3. Obtain ST ES0596 Rev 11 and SA0094 PDFs; inspect affected device revisions, errata/workarounds, tool versions and security relevance.
+4. Recheck ENISA SRP FAQ/manual when official site is accessible.
+All device-level relevance remains UNVERIFIED; tests remain NOT_RUN.

@@ -415,3 +415,7 @@ ST와 비교할 기능 범위와 제품군을 먼저 정의한다. 동급 기능
 - ENISA [SRP FAQ](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp/frequently-asked-questions) remains updated 2026-10-15; [AR Manual v1.3](https://www.enisa.europa.eu/sites/default/files/2026-11/SRP%20-%20User%20Manual%20-%20ARs%20v1.3.pdf) November 2026, page updated 2026-11-04.
 - EUR-Lex [CRA legal act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847): displayed current consolidated version date 2024-11-20. Limited search did not confirm a newer CRA amending/corrigendum act after tracked 2026-10-09 item; not exhaustive.
 - [Full 2026-12-14 watch report](CRA_OFFICIAL_SOURCE_WATCH_2026-12-14.md). Product-level applicability remains UNVERIFIED; tests NOT_RUN.
+
+
+## 2026-12-21 additions
+- [CRA Official Source Watch 2026-12-21](CRA_OFFICIAL_SOURCE_WATCH_2026-12-21.md): TI SLAU846G (Dec 2026), ST ES0596 v11.0 (2026-12-15), ST SA0094 v1.0 (2026-12-07), Commission conformity FAQ (2026-12-11). Primary PDF details explicitly marked UNVERIFIED where not opened.

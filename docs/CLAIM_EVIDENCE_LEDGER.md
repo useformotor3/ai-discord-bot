@@ -1318,3 +1318,11 @@ Batch direct quote reuse: **0/5**. Per-file quote counts are not inferred where 
 - CLM-CRA-20261214-003 — ST official catalogue lists ES0677 Rev 2.0 dated 2026-12-09; errata applicability UNVERIFIED.
 - CLM-CRA-20261214-004 — Limited current-source recheck did not confirm a newer CRA act, ENISA FAQ/manual revision or STM32G5 document revision; this is not an exhaustive absence claim.
 - TST-CA-01 — planned conformity-assessment evidence/process review after official FAQ PDF acquisition; NOT_RUN.
+
+
+## 2026-12-21 claims
+- CLM-CRA-20261221-001 — TI official PDF SLAU846G title page states revised December 2026; exact Rev F→G delta UNVERIFIED.
+- CLM-CRA-20261221-002 — ST official catalogue lists ES0596 v11.0, latest update 2026-12-15; errata contents/applicability UNVERIFIED.
+- CLM-CRA-20261221-003 — ST official catalogue lists SA0094 v1.0, latest update 2026-12-07; advisory contents/applicability UNVERIFIED.
+- CLM-CRA-20261221-004 — Commission official page confirms conformity-assessment FAQ publication 2026-12-11; PDF contents and interpretations UNVERIFIED.
+- SRC-CRA-20261221-001~004 correspond to the four primary publisher records in the weekly watch report. TST-CA-01 remains NOT_RUN.
